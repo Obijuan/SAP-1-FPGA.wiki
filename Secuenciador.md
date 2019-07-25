@@ -21,5 +21,9 @@ Y este es el resultado de su captura con **Pulse-View**. Se ha utilizado un peri
 
 ## Pruebas
 
+Circuitos de ejemplo para probar el secuenciador
+
+### Ejemplo 2: Salida del secuenciador en los LEDs
+
 [![Click to see the youtube video](http://img.youtube.com/vi/o9385jfFev0/0.jpg)](https://www.youtube.com/watch?v=o9385jfFev0)
 
