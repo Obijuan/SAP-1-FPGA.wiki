@@ -4,9 +4,9 @@ El **procesador SAP-1** (Simple As Possible) es un procesador académico extrema
 
 ## Resumen
 
-* Sólo 5 instrucciones: LDA, ADD, SUB, OUT, HLT
-* Códigos de operación compatibles con los procesadores 4004 y 8080 de Intel
-* Direccionamiento directo: Las instrucciones LDA, ADD y SUB indican la dirección de memoria donde está el operando
-* Un único registro accesible, de propósito general: A (Acumulador)
-* Tamaño de memoria: 16 bytes
+* Sólo **5 instrucciones**: LDA, ADD, SUB, OUT, HLT
+* Códigos de operación compatibles con los procesadores **4004** y **8080** de Intel
+* **Direccionamiento directo**: Las instrucciones LDA, ADD y SUB indican la dirección de memoria donde está el operando
+* Un único **registro** accesible, de propósito general: A (Acumulador)
+* Tamaño de **memoria**: 16 bytes
 
