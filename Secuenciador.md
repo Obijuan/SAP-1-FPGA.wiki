@@ -8,7 +8,7 @@ TODO
 
 ## Mediciones
 
-Este es el circuito de ejemplo usado para realizar las mediciones del secuenciador
+Este es el **circuito de ejemplo** usado para realizar las **mediciones** del secuenciador
 
 ([01-Seq-mediciones.ice](https://github.com/Obijuan/SAP-1-FPGA/raw/master/examples/Secuenciador/01-Seq-mediciones.ice))
 
