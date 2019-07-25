@@ -2,6 +2,8 @@
 
 * [Descripción](#descripci%C3%B3n)
 * TODO
+* Pruebas
+  * [Ejemplo 1: Prueba serie](#ejemplo-1-prueba-serie)
 
 ## Descripción
 
