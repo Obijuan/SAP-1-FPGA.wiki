@@ -39,7 +39,7 @@ En este **ejemplo** se configura el secuenciador para que genere un **reloj** de
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/sequencer/seq-03.png)
 
-En este **vídeo** lo vemos en acción. Al apretar el pulsador **arranca** un nuevo **ciclo de instrucción** y todas sus etapas se muestran en los **LEDs**
+En este **vídeo** lo vemos en acción. Al apretar el pulsador **arranca** un nuevo **ciclo de instrucción** y todas sus etapas se muestran en los **LEDs**. Al terminar el ciclo el secuenciador se queda en reposo, hasta que volvamos a apretar el botón. Esta es la **configuración manual**: Se ejecuta una instrucción cada vez que se aprieta el pulsador
 
 [![Click to see the youtube video](http://img.youtube.com/vi/o9385jfFev0/0.jpg)](https://www.youtube.com/watch?v=o9385jfFev0)
 
