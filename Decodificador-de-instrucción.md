@@ -26,6 +26,12 @@ El SAP-1 tiene **5 instrucciones**, de 8 bits. Cada una se identificada con un c
 | OUT         | 0xE             | Transferir el registro A al registro OUT |
 | HLT         | 0xF             | Detener el procesador                    |
 
+## Implementación
+
+El **decodificador** de instrucción se implementa muy fácilmente mediante **comparadores**. Sólo hay que comparar el **código de instrucción** recibido con el código correspondiente para activar la señal de la instrucción
+
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/Decoder-Inst/decoder-02.png)
+
 ## Pruebas
 
 Circuitos de **ejemplo** para **probar** el decodificador
