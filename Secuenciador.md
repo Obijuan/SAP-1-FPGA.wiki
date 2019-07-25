@@ -2,7 +2,7 @@
 
 * [Descripción](https://github.com/Obijuan/SAP-1-FPGA/wiki/Secuenciador#descripci%C3%B3n)
 * TODO
-* Mediciones
+* [Mediciones](#mediciones)
 
 ## Descripción
 
