@@ -33,5 +33,9 @@ Circuitos de **ejemplo** para **probar** el secuenciador
 
 ### Ejemplo 2: Salida del secuenciador en los LEDs
 
+([02-Seq-LEDs.ice](https://github.com/Obijuan/SAP-1-FPGA/raw/master/examples/Secuenciador/02-Seq-LEDs.ice))
+
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/sequencer/seq-03.png)
+
 [![Click to see the youtube video](http://img.youtube.com/vi/o9385jfFev0/0.jpg)](https://www.youtube.com/watch?v=o9385jfFev0)
 
