@@ -39,6 +39,13 @@ Circuitos de **ejemplo** para **probar** el decodificador
 
 ### Ejemplo 1: Prueba serie
 
+Para **comprobar** que el decodificador está funcionando correctamente le enviaremos **instrucciones desde el ordenador** a través del **puerto serie**, usando el **Script Communicator**. Sus salidas las conectamos a los **LEDs** para confirmar que se genera la señal correcta
+
+([01-Serial-test.ice](https://github.com/Obijuan/SAP-1-FPGA/raw/master/examples/Decodificador-Instruccion/01-Serial-test.ice))
+
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/Decoder-Inst/decoder-01.png)
+
+
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
