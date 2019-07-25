@@ -60,6 +60,6 @@ Para **comprobar** el funcionamiento le enviamos las instrucciones en **código 
 
 En este **vídeo** vemos el resultado. Con la primera instrucción se enciende el LED 4, correspondiente a LDA. Con las dos siguientes se enciende el LED 3 (instrucción ADD). Después el LED 2 (SUB). Luego el LED 1 (OUT) y por último el LED 0 (HLT). Al introducir 0xA0 (Desconocido) no se enciende ningún LED
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/MCpriu-EVec/0.jpg)](https://www.youtube.com/watch?v=MCpriu-EVec)
 
 
