@@ -8,4 +8,4 @@ TODO
 
 ## Mediciones
 
-
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/sequencer/seq-01.png)
