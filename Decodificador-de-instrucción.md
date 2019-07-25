@@ -13,6 +13,18 @@ El **decodificador de instrucción** es un circuito combinacional que recibe por
  
 TODO
 
+## Códigos de operación
+
+El SAP-1 tiene **5 instrucciones**, de 8 bits. Cada una se identificada con un código único, llamado **código de instrucción** (opcode), de **4 bits**, situado en los 4 bits de mayor peso de la instrucción. Esta es la **tabla** de los 5 códigos de instrucción:
+
+| Instrucción | Opcode (4 bits) | Descripción  |
+|-------------|-----------------|-------------|
+| LDA         | 0x0             | Cargar dato en el registro A |
+| ADD         | 0x1             | Sumar dato al registro A     |
+| SUB         | 0x2             | Restar dato al registro A    |
+| OUT         | 0xE             | Transferir el registro A al registro OUT |
+| HLT         | 0xF             | Detener el procesador                    |
+
 ## Pruebas
 
 Circuitos de **ejemplo** para **probar** el decodificador
