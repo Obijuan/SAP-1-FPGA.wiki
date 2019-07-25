@@ -8,4 +8,12 @@ TODO
 
 ## Mediciones
 
+Este es el circuito de ejemplo usado para realizar las mediciones del secuenciador
+
+([01-Seq-mediciones.ice](https://github.com/Obijuan/SAP-1-FPGA/raw/master/examples/Secuenciador/01-Seq-mediciones.ice))
+
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/sequencer/seq-01.png)
+
+Y este es el resultado de su captura con **Pulse-View**:
+
+
