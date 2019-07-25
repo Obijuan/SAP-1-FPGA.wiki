@@ -54,7 +54,7 @@ Simplemente hay que conectar la **señal done** del secuenciador con la de **sta
 
 En este **vídeo** se muestra en **acción**. El **periodo de reloj** está configurado a **200ms**. Para pararlo se hace un **reset** de la placa y el secuenciador vuelve al reposo. Al **apretar** el pulsador **arranca de nuevo**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/Kx84reMhPxE/0.jpg)](https://www.youtube.com/watch?v=Kx84reMhPxE)
 
 
 
