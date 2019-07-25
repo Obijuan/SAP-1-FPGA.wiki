@@ -48,7 +48,7 @@ En este **vídeo** lo vemos en acción. Al apretar el pulsador **arranca** un nu
 
 El **modo manual** es muy cómodo porque nos permite **ejecutar las instrucciones paso a paso**: una instrucción cada vez que apretamos el botón (siempre que haya terminado la anterior). Pero lo podemos configurar para trabajar en el **modo continuo**, en el que se ejecuta una instrucción detrás de otra
 
-(Circuito)
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/sequencer/seq-04.png)
 
 (Vídeo)
 
