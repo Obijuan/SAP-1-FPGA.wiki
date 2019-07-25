@@ -45,7 +45,20 @@ Para **comprobar** que el decodificador está funcionando correctamente le envia
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/Decoder-Inst/decoder-01.png)
 
+Para **comprobar** el funcionamiento le enviamos las instrucciones en **código máquina** correspondientes a este **programa** (tomado de libro "Digital Computer Electronics"). En total son **7 bytes**. El último se corresponde a una instrucción desconocida
 
+| Código máquina | Instrucción |
+|----------------|-------------|
+| 0x09           |  LDA 9      |
+| 0x1A           |  ADD 10     |
+| 0x1B           |  ADD 11     |
+| 0x2C           |  SUB 12     |
+| 0xE0           |  OUT        |
+| 0xF0           |  HLT        |
+| 0xA0           | Desconocida |
+
+
+En este **vídeo** vemos el resultado. Con la primera instrucción se enciende el LED 4, correspondiente a LDA. Con las dos siguientes se enciende el LED 3 (instrucción ADD). Después el LED 2 (SUB). Luego el LED 1 (OUT) y por último el LED 0 (HLT). Al introducir 0xA0 (Desconocido) no se enciende ningún LED
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
