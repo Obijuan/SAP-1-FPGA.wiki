@@ -1,1 +1,23 @@
+## Contenido
+
+* [Descripción](#descripci%C3%B3n)
+* TODO
+
+## Descripción
+
+El **decodificador de instrucción** es un circuito combinacional que recibe por su entrada el **código de la instrucción** (opcode), de 4 bits, y activa una única salida correspondiente a la instrucción
+
+## Bloque
+ 
 TODO
+
+## Pruebas
+
+Circuitos de **ejemplo** para **probar** el decodificador
+
+### Ejemplo 1: 
+
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+
