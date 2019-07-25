@@ -15,7 +15,7 @@ TODO
 
 Circuitos de **ejemplo** para **probar** el decodificador
 
-### Ejemplo 1: 
+### Ejemplo 1: Prueba serie
 
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
