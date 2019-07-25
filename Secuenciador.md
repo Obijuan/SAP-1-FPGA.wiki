@@ -14,6 +14,6 @@ Este es el **circuito de ejemplo** usado para realizar las **mediciones** del se
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/sequencer/seq-01.png)
 
-Y este es el resultado de su captura con **Pulse-View**. Se ha utilizado un periodo de reloj de 2ms:
+Y este es el resultado de su captura con **Pulse-View**. Se ha utilizado un periodo de reloj de **2ms**:
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/sequencer/seq-02.png)
