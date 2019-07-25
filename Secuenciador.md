@@ -43,3 +43,12 @@ En este **vídeo** lo vemos en acción. Al apretar el pulsador **arranca** un nu
 
 [![Click to see the youtube video](http://img.youtube.com/vi/o9385jfFev0/0.jpg)](https://www.youtube.com/watch?v=o9385jfFev0)
 
+### Ejemplo 3: Ejecución en continuo
+
+El **modo manual** es muy cómodo porque nos permite **ejecutar las instrucciones paso a paso**: una instrucción cada vez que apretamos el botón (siempre que haya terminado la anterior). Pero lo podemos configurar para trabajar en el **modo continuo**, en el que se ejecuta una instrucción detrás de otra
+
+(Circuito)
+
+(Vídeo)
+
+
