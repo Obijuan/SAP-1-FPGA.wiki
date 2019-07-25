@@ -50,6 +50,8 @@ El **modo manual** es muy cómodo porque nos permite **ejecutar las instruccione
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/sequencer/seq-04.png)
 
+Simplemente hay que conectar la **señal done** del secuenciador con la de **start**, combinada con el arranque del pulsador mediante una **OR**. Con el **pulsador** emitimos el **tic inicial** que una vez que llega al secuenciador entra en el **bucle done-start** y no termina hasta que se haga un **reset**
+
 (Vídeo)
 
 
