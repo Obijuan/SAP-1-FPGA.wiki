@@ -3,6 +3,7 @@
 * [Descripción](#descripci%C3%B3n)
 * TODO
 * [Códigos de operación](#c%C3%B3digos-de-operaci%C3%B3n)
+* [Implementación](#implementaci%C3%B3n)
 * [Pruebas](#pruebas)
   * [Ejemplo 1: Prueba serie](#ejemplo-1-prueba-serie)
 
