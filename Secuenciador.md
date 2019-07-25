@@ -5,7 +5,7 @@
 * [Mediciones](#mediciones)
 * [Pruebas](#pruebas)
   * [Ejemplo 2: Salida del secuenciador en los LEDs](#ejemplo-2-salida-del-secuenciador-en-los-leds)
-  * [Ejemplo 3: Modo en continuo](h#ejemplo-3-ejecuci%C3%B3n-en-continuo)
+  * [Ejemplo 3: Modo en continuo](#ejemplo-3-ejecuci%C3%B3n-en-continuo)
 
 ## Descripción
 
