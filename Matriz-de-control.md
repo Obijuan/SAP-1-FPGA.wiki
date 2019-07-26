@@ -121,6 +121,12 @@ En la **página 149** del libro de referencia "Digital Computer Electronics", **
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/control-matrix/control-mat-05.png)
 
+### Ejemplo 2: Microinstrucciones por puerto serie
+
+Para **verificar** que la matriz de control está generando todas las **microórdene**s correctamente usaremos este **circuito de ejemplo** que envía las **microinstrucciones** por el **puerto serie** al ordenador, para así comprobar si los valores son los mismos que los indicados en el libro de referencia
+
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/control-matrix/control-mat-06.png)
+
 TODO
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
