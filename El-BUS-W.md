@@ -19,7 +19,7 @@ En el **diseño original del SAP-1**, los elementos **vuelcan** sus datos al bus
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/BUS-W/bus-w-01.png)
 
-Las** microórdene**s que controlan el volcado de datos al bus son:
+En total hay **5 elementos** que **escriben** en el BUS: el registro PC, la memoria, el registro de instrucción, el registro A y la unidad aritmético-lógica (ALU). Las **5 microórdenes** necesarias para realizar este volcado se muestran en esta **tabla**
 
 | Microórdenes de volcado al bus |  Descripción |
 |--------------------------------|--------------|
