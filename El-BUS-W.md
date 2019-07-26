@@ -29,7 +29,11 @@ En total hay **5 elementos** que **escriben** en el BUS: el registro PC, la memo
 | EA                             | Volcado del registro A |
 | EU                             | Volcado del resultado de la Unidad Aritmético-Lógica (ALU) |
 
+Nosotros desde la FPGA utilizaremos un componente **HUB**, de **acceso al bus**, similar a los Hubs que se utilizan para conectar los ordenadores a las redes: Dispone de **5 entradas de datos** (Slots) de 8 bits, donde se conectan los 5 elementos que escriben en el bus
 
+(Dibujo)
+
+Cada slot se controla con su correspondiente **señal de control**. Cuando se activa la señal de control del slot i, se envía al BUS W el dato del componente conectado a ese slot
 
 
 
