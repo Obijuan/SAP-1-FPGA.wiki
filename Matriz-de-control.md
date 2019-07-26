@@ -75,7 +75,7 @@ Este es el **resultado** que obtenemos. Sólo se muestran **7 microórdenes** m�
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/control-matrix/control-mat-04.png)
 
-En la página 149 del libro de referencia "Digital Computer Electronics", figura 10-5 vemos todas las microórdenes correspondientes al ciclo de instrucción de LDA. Lo comparamos con el generado por nuestro circuito en la FPGA, y es exactamente igual. ¡Vamos bien! :-)
+En la **página 149** del libro de referencia "Digital Computer Electronics", **figura 10-5** vemos todas las microórdenes correspondientes al **ciclo de instrucción de LDA**. Lo comparamos con el generado por nuestro **circuito en la FPGA**, y es exactamente igual. ¡Vamos bien! :-)
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/control-matrix/control-mat-05.png)
 
