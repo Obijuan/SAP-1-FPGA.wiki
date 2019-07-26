@@ -3,4 +3,5 @@
 # Procesador SAP-1
 
 1. [Unidad de Control](https://github.com/Obijuan/SAP-1-FPGA/wiki/La-unidad-de-control)  
-    1-1. [Secuenciador](https://github.com/Obijuan/SAP-1-FPGA/wiki/Secuenciador) 
+  1-1. [Secuenciador](https://github.com/Obijuan/SAP-1-FPGA/wiki/Secuenciador)  
+  1-2. [Decodificador de Instrucción](https://github.com/Obijuan/SAP-1-FPGA/wiki/Decodificador-de-instrucci%C3%B3n)
