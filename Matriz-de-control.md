@@ -57,10 +57,7 @@ Para obtener las señales que son **activas a nivel bajo** (#), sólo hay que co
 
 Ejemplo: ¿Cuándo se debe activar la señal LA#?. Mirando su ecuación vemos que se activará en el ciclo **T5** cuando la instrucción es **LDA** o bien en el ciclo **T6** si se trata de la instrucción **ADD** o **SUB**. Luego aplicamos un not y ya tenemos la microorden LA#
 
-(* Circuito *)
-
-
-TODO
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/control-matrix/control-mat-02.png)
 
 ## Pruebas
 
