@@ -15,7 +15,7 @@ TODO
 
 El **BUS W** es un "cable" de 8 bits por el que viaja la información. Los elementos realizan **dos operaciones en este bus**: lectura y escritura. La **operación de lectura** es igual que en cualquier cable: simplemente conectamos los cables y ya podemos leer. Desde **Icestudio** usaremos **etiquetas**
 
-En el **diseño original del SAP-1**, los elementos **vuelcan** sus datos mediante una **puerta triestado**. Tienen una **entrada de 8 bits** con los datos a llevar a bus, y una **entrada de control** para realizar la escritura
+En el **diseño original del SAP-1**, los elementos **vuelcan** sus datos al bus mediante una **puerta triestado**. Tienen una **entrada de 8 bits** con los datos a llevar a bus, y una **entrada de control** para realizar la escritura
 
 (* Dibujo puerta triestado *)
 
