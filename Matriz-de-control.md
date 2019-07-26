@@ -71,6 +71,9 @@ Usamos el **secuenciador** y el **decodificador de instrucciones** para **probar
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/control-matrix/control-mat-03.png)
 
+Este es el **resultado** que obtenemos. Sólo se muestran **7 microórdenes** más el reloj. En total 8 canales, que es lo máximo disponible en el **analizador lógico** que tengo
+
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/control-matrix/control-mat-04.png)
 
 TODO
 
