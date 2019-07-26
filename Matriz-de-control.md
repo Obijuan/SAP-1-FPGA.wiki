@@ -35,6 +35,30 @@ En esta **tabla** se resumen las **12 microórdenes** que tiene el procesador SA
 
 ## Implementación
 
+La matriz de control se puede implementar usando cables y puertas lógicas. Esto se denomina **implementación cableada**. Para ello sólo necesitamos conocer las **ecuaciones booleanas** que definen cada microorden: Nos indican cuándo se tienen que activar
+
+| Nombre     | Descripción |  Ecuación |
+|------------|-------------|-----------|
+| CP         | Incrementar el PC en 1                  | Cp = T2 | 
+| EP         | Sacar el contador de programa PC al Bus | Ep = T1 |
+| LM#        | Cargar dato del bus en registro MAR     | LM = T1 + T4.(LDA + ADD + SUB)  |
+| CE#        | Sacar la salida de la memoria al Bus    | CE = T3 + T5.(LDA + ADD + SUB)  |
+| LI#        | Cargar el dato del bus en el registro de Instrucción | LI = T3  |
+| EI#        | Sacar el registro de instrucción al Bus | EI = T4.(LDA + ADD + SUB) | 
+| LA#        | Cargar dato del bus en registro A       | LA = T5.LDA + T6.(ADD + SUB) |   
+| EA         | Sacar el registro A al Bus              | EA = T4.OUT  |
+| SU         | Seleccionar operación de resta          | SU = T6.SUB |
+| EU         | Sacar el resultado de la Alu por el Bus | EU = T6.(ADD + SUB)  |  
+| LB#        | Cargar dato del bus en registro B       | LB = T5.(ADD + SUB)  |
+| LO#        | Cargar dato del bus en registro OUT     | LO = T4.OUT  |
+
+Para obtener las señales que son **activas a nivel bajo** (#), sólo hay que conocer su ecuación como si fuesen activas a nivel alto y simplemente aplicar una **puerta not**
+
+Ejemplo: ¿Cuándo se debe activar la señal LA#?. Mirando su ecuación vemos que se activará en el ciclo **T5** cuando la instrucción es **LDA** o bien en el ciclo **T6** si se trata de la instrucción **ADD** o **SUB**. Luego aplicamos un not y ya tenemos la microorden LA#
+
+(* Circuito *)
+
+
 TODO
 
 ## Pruebas
