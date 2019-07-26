@@ -64,6 +64,9 @@ En los ciclos T4, T5 y T6 las microinstrucciones dependen de la instrucción a e
 | LDA       |   T4   |  0x1A3           | LM# y EI#            |
 | LDA       |   T5   |  0x2C3           | CE# y LA#            |
 | LDA       |   T6   |  0x3E3           | Ninguna              |
+|-----------|--------|------------------|----------------------|
+| ADD       |   T4   |  0x1A3           | LM# y EI#            |
+| ADD       |   T5   |  
 
 
 ## Implementación
