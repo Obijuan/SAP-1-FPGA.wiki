@@ -37,6 +37,10 @@ Cada slot se controla con su correspondiente **señal de control** (CSi). Cuando
 
 ## Implementación
 
+Este **HUB** de acceso al **BUS W** se implementa muy fácilmente con un **multiplexor de 8 a 1** de 8 bits, y un **codificador de 8 a 3**. Como sólo escriben 5 elementos, dejamos los 3 de mayor peso sin conectar. En el codificador conectamos estas tres entradas a **0**
+
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/BUS-W/bus-w-03.png)
+
 
 ## Pruebas
 
