@@ -11,6 +11,27 @@ La **matriz de control** es el circuito **combinacional** que genera las **seña
  
 TODO
 
+## Microórdenes
+
+Las **señales de control** que llegan a todos los elementos del procesador se denominan microórdenes. Así, por ejemplo, para cargar un dato en el registro A desde el bus se debe activar la microórden LA# (El símbolo # significa que es una señal activa a nivel bajo)
+
+En esta **tabla** se resumen las **12 microórdenes** que tiene el procesador SAP-1. Se generan en la matriz de control, a partir del estado y la instrucción actual. Algunas son **activas a nivel bajo** y otras a **nivel alto**
+
+| Nombre     | Descripción                             | 
+|------------|-----------------------------------------|
+| CP         | Incrementar el PC en 1                  | 
+| EP         | Sacar el contador de programa PC al Bus | 
+| LM#        | Cargar dato del bus en registro MAR     | 
+| CE#        | Sacar la salida de la memoria al Bus    | 
+| LI#        | Cargar el dato del bus en el registro de Instrucción |
+| EI#        | Sacar el registro de instrucción al Bus | 
+| LA#        | Cargar dato del bus en registro A       |   
+| EA         | Sacar el registro A al Bus              | 
+| SU         | Seleccionar operación de resta          | 
+| EU         | Sacar el resultado de la Alu por el Bus |  
+| LB#        | Cargar dato del bus en registro B       | 
+| LO#        | Cargar dato del bus en registro OUT     | 
+
 ## Implementación
 
 TODO
