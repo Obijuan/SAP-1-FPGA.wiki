@@ -67,6 +67,10 @@ Circuitos de **ejemplo** para **probar** la matriz de control
 
 ### Ejemplo 1: Visualizando las microórdenes de LDA
 
+Usamos el **secuenciador** y el **decodificador de instrucciones** para **probar** la matriz de control. Introducimos el código de operación de la instrucción LDA y capturamos con el **analizador lógico** 7 microórdenes y el reloj. Este es el circuito:
+
+(* Circuito *)
+
 TODO
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
