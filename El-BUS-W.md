@@ -2,6 +2,7 @@
 
 * [Descripción](#descripci%C3%B3n)
 * TODO
+* [Hub de acceso al BUS](#hub-de-acceso-al-bus)
 
 ## Descripción
 
