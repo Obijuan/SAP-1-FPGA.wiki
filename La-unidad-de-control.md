@@ -42,6 +42,6 @@ Al **probar** la matriz de control prácticamente ya hemos probado toda la **uni
 
 Al **apretar el pulsador**, se captura el **código de operación** de **HALT** y llega a la Unidad de control. Veremos cómo el **LED7 se enciende** y si conectamos el analizador, comprobamos que a partir de ese momento las microórdenes no cambian. Ni hay señal reloj
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/B-2FEkudqWM/0.jpg)](https://www.youtube.com/watch?v=B-2FEkudqWM)
 
 Si ponemos el **código de operación** de otra instrucción, por ejemplo el de LDA, entonces el **LED NO se encience** y sí vemos correctamente las señales con el **analizador**, igual que en los ejemplos la matriz de control. **¡Nuestra unidad de control está operativa y lista!**
