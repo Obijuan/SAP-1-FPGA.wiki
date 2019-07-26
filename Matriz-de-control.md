@@ -127,6 +127,12 @@ Para **verificar** que la matriz de control está generando todas las **microór
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/control-matrix/control-mat-06.png)
 
+Las **12 microórdenes** generadas por la **matriz de control** se agrupan una **palabra de 16 bits**, rellenando los **4 bits de mayor** peso con **0**. Esta palabra se transmite por el puerto serie en cada **flanco de subida** de la señal de reloj
+
+**Cargamos** el circuito en la FPGA para probarlo. En el ordenador abrimos el **Script Communicator**. Al apretar el **pulsador** nos aparecerá en el terminal la cadena:  **05 e3 0b e3 02 63 01 a3 02 c3 03 e3**. La agrupamos en palabras de 16 bits y eliminamos el 0 de la izquierda: **5E3 BE3 263 1A3 2C3 3E3**
+
+(Vídeo)
+
 TODO
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
