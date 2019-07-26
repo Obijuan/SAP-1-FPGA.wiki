@@ -50,6 +50,10 @@ Circuitos de **ejemplo** para **probar** el BUS
 
 ### Ejemplo 1: 
 
+TODO
+
+Usar el secuenciador para conectar T1 - T5 a las entradas de control del hub. Como datos se sitúan constantes de 8 bits que se muestran en los LEDs
+
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 
