@@ -23,6 +23,10 @@ La **unidad de control** se implemente a partir de los tres componentes que ya c
 
 Cuando le llega la **instrucción HALT** por su entrada **opcode**, su estado cambia a **desconectada**, por lo que este **biestable RS** se pone a **0** y **bloquea** la **señal de reloj**, que deja de llegar al resto de componentes. Todo el procesador se **detiene**. Sólo volverá a arrancar si se hace un **reset**
 
+En esta primera versión, la unidad de control ejecuta un **ciclo completo de instrucción** cada vez que recibe un **tic por start** (y siempre que esté encendida). Terminado el ciclo se queda esperando a que llegue otro tic. Esto nos permite ejecutar los programas paso a paso
+
+La **salida** de la unidad de control son las **12 microórdenes**, la **señal de reloj** (clk) y su estado (busy)
+
 ## Pruebas
 
 Circuitos de **ejemplo** para **probar** la unidad de control
