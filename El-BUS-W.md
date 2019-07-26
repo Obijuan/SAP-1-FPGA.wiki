@@ -17,10 +17,9 @@ El **BUS W** es un "cable" de 8 bits por el que viaja la información. Los eleme
 
 En el **diseño original del SAP-1**, los elementos **vuelcan** sus datos al bus mediante una **puerta triestado**. Tienen una **entrada de 8 bits** con los datos a llevar a bus, y una **entrada de control** para realizar la escritura
 
-(* Dibujo puerta triestado *)
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/BUS-W/bus-w-01.png)
 
-
-. Las** microórdene**s que controlan el volcado de datos al bus son:
+Las** microórdene**s que controlan el volcado de datos al bus son:
 
 | Microórdenes de volcado al bus |  Descripción |
 |--------------------------------|--------------|
