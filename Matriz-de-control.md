@@ -57,7 +57,7 @@ Los tres primeros ciclos (T1, T2 y T3) son los **mismos** para todas las instruc
 |  T2    |  0xBE3            |  CP               |
 |  T3    |  0x263            |  CE# y LI#        |
 
-En los ciclos T4, T5 y T6 las microinstrucciones dependen de la instrucción a ejecutar. Se muestran en esta tabla:
+En los ciclos T4, T5 y T6 las microinstrucciones dependen de la instrucción a ejecutar. Se muestran en esta **tabla**:
 
 |Instrucción| Estado | Microinstrucción | Microórdenes activas |
 |-----------|--------|------------------|----------------------|
