@@ -17,7 +17,11 @@ TODO
 
 ## Implementación
 
+La **unidad de control** se implemente a partir de los tres componentes que ya conocemos: **Secuenciador**, **Decodificador de instrucción** y **Matriz de control**. Tiene un **biestable RS de estado**, que indica si la unidad está funcionando o no. Al hacerse un reset por defecto se enciende
 
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/control-unit/control-01.png)
+
+Cuando le llega la **instrucción HALT** por su entrada **opcode**, su estado cambia a **desconectada**, por lo que este **biestable RS** se pone a **0** y **bloquea** la **señal de reloj**, que deja de llegar al resto de componentes. Todo el procesador se **detiene**. Sólo volverá a arrancar si se hace un **reset**
 
 ## Pruebas
 
