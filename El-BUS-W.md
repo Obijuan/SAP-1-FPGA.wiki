@@ -5,7 +5,7 @@
 
 ## Descripción
 
-El **BUS** es el componente por el que viajan los **datos de 8 bits** de una parte del procesador a otra. En la arquitectura del SAP-1 todos los elementos están interconectados a través de él
+El **BUS** es el componente por el que viajan los **datos de 8 bits** de una parte del procesador a otra. En la arquitectura del SAP-1 todos los elementos están interconectados a través de él. Se llama **BUS W**
 
 ## Bloque
  
