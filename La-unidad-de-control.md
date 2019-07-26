@@ -4,6 +4,7 @@
 * TODO
 * [Implementación](#implementaci%C3%B3n)
 * [Pruebas](#pruebas)
+  * [Ejemplo 1: Probndo HALT](#ejemplo-1-probando-halt)
 
 ## Descripción
 
