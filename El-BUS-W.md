@@ -13,7 +13,7 @@ TODO
 
 ## HUB de acceso al BUS
 
-El **BUS W** es un "cable" de 8 bits por el que viaja la información. Los elementos realizan dos operaciones en este bus: lectura y escritura. La **operación de lectura** es igual que en cualquier cable: simplemente conectamos los cables y ya podemos leer. Desde Icestudio usaremos etiquetas
+El **BUS W** es un "cable" de 8 bits por el que viaja la información. Los elementos realizan **dos operaciones en este bus**: lectura y escritura. La **operación de lectura** es igual que en cualquier cable: simplemente conectamos los cables y ya podemos leer. Desde Icestudio usaremos etiquetas
 
 El **volcado de datos** al bus no se puede realiar de cualquier forma, ya que si más de dos componentes escriben sus datos a la vez, se produciría una **colisión**, y la información se corrompería. En el SAP-1 se resuelve en la unidad de control. Se garantiza que en todo momento sólo hay uno o ningún elemento escribiendo en el bus
 
