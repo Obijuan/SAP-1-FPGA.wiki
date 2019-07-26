@@ -36,6 +36,35 @@ En esta **tabla** se resumen las **12 microórdenes** que tiene el procesador SA
 | LB#        | Cargar dato del bus en registro B       | 
 | LO#        | Cargar dato del bus en registro OUT     | 
 
+## Microinstrucciones
+
+En total hay **12 microórdenes** que varían según los ciclos T1 - T6. A la **agrupación** de estas microórdenes en una **palabra de 12 bits** la denominamos **microinstrucción**. Así, en cada ciclo se genera una microinstrucción de 12-bits. Este es el **formato** de las microinstrucciones:
+
+**CP EP LM# CE# LI# EI# LA# EA SU EU LB# LO#**
+
+Por ejemplo, la **microinstrucción 0x5E3** se corresponde el siguiente estado de las microórdenes:
+
+| CP |EP |LM#| CE#| LI#| EI#| LA#| EA| SU| EU| LB#| LO#|
+|----|---|----|---|----|----|----|---|----|---|---|---|
+| 0  | 1 | 0  | 1 | 1  |  1 |  1 | 0 |  0 | 0 | 1 | 1 |
+
+Los tres primeros ciclos (T1, T2 y T3) son los **mismos** para todas las instrucciones. Control el acceso a memoria para la lectura de la instrucción e incremento del contador de programa (PC). Las **microinstrucciones** que se generan son:
+
+| Estado |  Microinstrucción | Microórdenes activas |
+|--------|-------------------|-------------------|
+|  T1    |  0x5E3            |  EP y LM#         |
+|  T2    |  0xBE3            |  CP               |
+|  T3    |  0x263            |  CE# y LI#        |
+
+En los ciclos T4, T5 y T6 las microinstrucciones dependen de la instrucción a ejecutar. Se muestran en esta tabla:
+
+|Instrucción| Estado | Microinstrucción | Microórdenes activas |
+|-----------|--------|------------------|----------------------|
+| LDA       |   T4   |  0x1A3           | LM# y EI#            |
+| LDA       |   T5   |  0x2C3           | CE# y LA#            |
+| LDA       |   T6   |  0x3E3           | Ninguna              |
+
+
 ## Implementación
 
 La matriz de control se puede implementar usando cables y puertas lógicas. Esto se denomina **implementación cableada**. Para ello sólo necesitamos conocer las **ecuaciones booleanas** que definen cada microorden: Nos indican cuándo se tienen que activar
