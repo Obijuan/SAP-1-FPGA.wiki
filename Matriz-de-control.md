@@ -5,7 +5,7 @@
 
 ## Descripción
 
-TODO
+La **matriz de control** es un circuito **combinacional** que genera las **señales de control** (microórdenes) necesarias en el **estado actual** para ejecutar la instrucción. Recibe como entrada el estado actual (las señales T1 - T6) y la instrucción en curso
 
 ## Bloque
  
