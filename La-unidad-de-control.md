@@ -31,8 +31,14 @@ La **salida** de la unidad de control son las **12 microórdenes**, la **señal 
 
 Circuitos de **ejemplo** para **probar** la unidad de control
 
-### Ejemplo 1: Visualizando las microórdenes de LDA
+### Ejemplo 1: Probando HALT
+
+Al **probar** la matriz de control prácticamente ya hemos probado toda la **unidad de control**. Sólo nos falta comprobar que la **instrucción HALT** detiene el sistema. Lo probamos en este ejemplo. Inicialmente tenemos el **LED7** que estará **apagado** (porque la unidad de control está encendida)
+
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/control-unit/control-02.png)
+
+Al **apretar el pulsador**, se captura el **código de operación** de **HALT** y llega a la Unidad de control. Veremos cómo el **LED7 se enciende** y si conectamos el analizador, comprobamos que a partir de ese momento las microórdenes no cambian. Ni hay señal reloj
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
-
+Si ponemos el **código de operación** de otra instrucción, por ejemplo el de LDA, entonces el **LED NO se encience** y sí vemos correctamente las señales con el **analizador**, igual que en los ejemplos la matriz de control. **¡Nuestra unidad de control está operativa y lista!**
