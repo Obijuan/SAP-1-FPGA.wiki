@@ -5,6 +5,7 @@
 * [Microórdenes](#micro%C3%B3rdenes)
 * [Implementación](#implementaci%C3%B3n)
 * [Pruebas](#pruebas)
+  * [Ejemplo 1: Visualizando las microórdenes de LDA](#ejemplo-1-visualizando-las-micro%C3%B3rdenes-de-lda)
 
 ## Descripción
 
