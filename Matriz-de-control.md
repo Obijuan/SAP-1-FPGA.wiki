@@ -2,6 +2,7 @@
 
 * [Descripción](#descripci%C3%B3n)
 * TODO
+* [Microórdenes](#microordenes)
 
 ## Descripción
 
@@ -11,7 +12,7 @@ La **matriz de control** es el circuito **combinacional** que genera las **seña
  
 TODO
 
-## Microordenes
+## Microórdenes
 
 Las **señales de control** que llegan a todos los elementos del procesador se denominan microórdenes. Así, por ejemplo, para cargar un dato en el registro A desde el bus se debe activar la microorden LA# (El símbolo # significa que es una señal activa a nivel bajo)
 
