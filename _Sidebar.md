@@ -7,4 +7,4 @@
 1.1 [Secuenciador](https://github.com/Obijuan/SAP-1-FPGA/wiki/Secuenciador)  
 1.2 [Decodificador de Instrucción](https://github.com/Obijuan/SAP-1-FPGA/wiki/Decodificador-de-instrucci%C3%B3n)  
 1.3 [Matriz de Control](https://github.com/Obijuan/SAP-1-FPGA/wiki/Matriz-de-control)
-2. El BUS
+2. [El BUS W](https://github.com/Obijuan/SAP-1-FPGA/wiki/El-BUS-W)
