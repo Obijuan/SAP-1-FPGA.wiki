@@ -131,10 +131,6 @@ Las **12 microórdenes** generadas por la **matriz de control** se agrupan una *
 
 **Cargamos** el circuito en la FPGA para probarlo. En el ordenador abrimos el **Script Communicator**. Al apretar el **pulsador** nos aparecerá en el terminal la cadena:  **05 e3 0b e3 02 63 01 a3 02 c3 03 e3**. La agrupamos en palabras de 16 bits y eliminamos el 0 de la izquierda: **5E3 BE3 263 1A3 2C3 3E3**
 
-(Vídeo)
-
-TODO
-
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/w_M3xzIuRok/0.jpg)](https://www.youtube.com/watch?v=w_M3xzIuRok)
 
 
