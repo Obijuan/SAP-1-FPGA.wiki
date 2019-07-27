@@ -48,7 +48,7 @@ Este **HUB** de acceso al **BUS W** se implementa muy fácilmente con un **multi
 
 Circuitos de **ejemplo** para **probar** el BUS
 
-### Ejemplo 1: 
+### Ejemplo 1: Secuencia en los LEDs
 
 TODO
 
