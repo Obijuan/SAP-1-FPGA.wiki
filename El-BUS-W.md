@@ -46,14 +46,15 @@ Este **HUB** de acceso al **BUS W** se implementa muy fácilmente con un **multi
 
 ## Pruebas
 
-Circuitos de **ejemplo** para **probar** el BUS
+Circuitos de **ejemplo** para **probar** el BUS W
 
 ### Ejemplo 1: Secuencia en los LEDs
 
-TODO
+**Prueba** de funcionamiento del **HUB** de acceso al **bus W**. Se introducen **5 datos** por los **slots de datos**, y se usa el bloque secuenciador para volcarlos al BUS, uno detrás de otro. Los LEDs están conectados al BUS W para mostrar su contenido. Al apretar el pulsador se reproduce una secuencia de 5 estados en los LEDs, que cambia cada medio segundo
 
-Usar el secuenciador para conectar T1 - T5 a las entradas de control del hub. Como datos se sitúan constantes de 8 bits que se muestran en los LEDs
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/BUS-W/bus-w-04.png)
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+[![Click to see the youtube video](http://img.youtube.com/vi/Q8jJl_le-kY/0.jpg)](https://www.youtube.com/watch?v=Q8jJl_le-kY)
 
 
