@@ -19,6 +19,7 @@ El **PC** se implementa mediante un **registro de 4 bits**. Su salida se pasa po
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/PC/PC-01.png)
 
+Como el **bus W** es de 8 bits, la salida final del bloque PC se amplia a 8 bits. Los cuatro bits de mayor peso se ponen a 0. Se ha añadido la **salida done** para simplificar la depuración. Esto nos permitirá conectarlo directamente al **display** de dígitos de 7 segmentos
 
 ## Pruebas
 
