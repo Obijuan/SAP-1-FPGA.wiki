@@ -56,6 +56,7 @@ Circuitos de **ejemplo** para **probar** el BUS W
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/BUS-W/bus-w-04.png)
 
+En este **vídeo** lo vemos en funcionamiento. Nuestro HUB de bus funciona y está listo para usarlo en la ruta de datos del SAP-1. **¡Ya tenemos BUS W!**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/Q8jJl_le-kY/0.jpg)](https://www.youtube.com/watch?v=Q8jJl_le-kY)
 
