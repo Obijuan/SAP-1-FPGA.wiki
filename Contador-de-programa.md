@@ -31,7 +31,7 @@ Circuitos de **ejemplo** para **probar** el PC. En vez de hacer circuitos indepe
 
 En este ejemplo colocamos la **unidad de control** y la conectamos al **contador de programa**. Por los LEDs vemos el PC, en binario. Cada vez que **apretamos** el pulsador SW1 se inicia un **ciclo de instrucción** y el PC se incrementa en uno
 
-(* Circuito *)
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/PC/PC-02.png)
 
 Por la entrada **opcode** de la **unidad de control** colamos el **código de operación** de una instrucción válida, como por ejemplo LDA (0x0). Si ponemos el de HALT se enciendo un **LED externo** y el PC no se incrementa
 
