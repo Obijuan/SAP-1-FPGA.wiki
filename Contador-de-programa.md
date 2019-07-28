@@ -35,7 +35,7 @@ En este ejemplo colocamos la **unidad de control** y la conectamos al **contador
 
 Por la entrada **opcode** de la **unidad de control** colamos el **código de operación** de una instrucción válida, como por ejemplo LDA (0x0). Si ponemos el de HALT se enciendo un **LED externo** y el PC no se incrementa
 
-En este **vídeo** se muestra en funcionamiento. Inicialmente todos los **LEDs están apagados**, porque el PC vale 0. Significa que la próxima instrucción a ejecutar es la de la **dirección 0**. Al apretar el pulsador se incrementa y vemos los valores binarios desde 1 hasta 15 en los LEDs. Si apretamos reset el PC inicializa a 0
+En este **vídeo** se muestra en funcionamiento. Inicialmente todos los **LEDs están apagados**, porque el PC vale 0. Significa que la próxima instrucción a ejecutar es la de la **dirección 0**. Al apretar el pulsador se incrementa y vemos los valores binarios desde 1 hasta 15 en los LEDs. Si apretamos el **botón de reset** el PC inicializa a 0
 
 [![Click to see the youtube video](http://img.youtube.com/vi/frbPCgFBmeo/0.jpg)](https://www.youtube.com/watch?v=frbPCgFBmeo)
 
