@@ -6,7 +6,7 @@
 
 ## Descripción
 
-TODO
+El **contador de programa** (PC) es un **registro de 4 bits** que contiene la dirección de memoria de la **instrucción a ejecutar**. En el SAP-1 sólo se puede acceder a **16 posiciones de memoria** (Desde la 0x0 a la 0xF). El PC se incrementa cuando la **unidad de control** activa la **microorden CP** y llega un **flanco de bajada** por la señal de reloj (clk#)
 
 ## Bloque
  
