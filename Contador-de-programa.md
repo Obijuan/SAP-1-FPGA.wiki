@@ -44,4 +44,11 @@ Cuando llega a 15 y se aprieta el botón, el PC vuelve a 0, porque es de 4 bits,
 
 ### Ejemplo 2: Visualización del PC en los displays de 7 segmentos
 
+Si conectamos el display SPI de 7 segmentos que pusimos en funcionamiento en el cuaderno técnico x, veremos el valor del PC en exadecimal en vez de binario. Usamos la señal done que añadimos en el PC para actualizar el display con cada cambio del PC. 
+
+(* Circuito *)
+
+El circuito es igual que el ejemplo 1, pero visualizando el PC en el display en vez de los LEDs
+
+(* Vídeo *)
 
