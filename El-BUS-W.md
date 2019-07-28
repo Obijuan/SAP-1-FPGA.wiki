@@ -5,7 +5,7 @@
 * [Hub de acceso al BUS](#hub-de-acceso-al-bus)
 * [Implementación](#implementaci%C3%B3n)
 * [Pruebas](#pruebas)
-  
+  * [Ejemplo 1: Secuencia en los LEDs](#ejemplo-1-secuencia-en-los-leds)
 
 ## Descripción
 
