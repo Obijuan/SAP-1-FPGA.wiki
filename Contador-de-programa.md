@@ -5,6 +5,7 @@
 * [Implementación](#implementaci%C3%B3n)
 * [Pruebas](#pruebas)
   * [Ejemplo 1: Visualización del PC en los LEDs](#ejemplo-1-visualizaci%C3%B3n-del-pc-en-los-leds)
+  * [Ejemplo 2: Visualización del PC en los displays de 7 segmentos](#ejemplo-2-visualizaci%C3%B3n-del-pc-en-los-displays-de-7-segmentos)
 
 
 ## Descripción
