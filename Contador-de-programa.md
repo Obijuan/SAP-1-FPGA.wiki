@@ -37,6 +37,8 @@ Por la entrada **opcode** de la **unidad de control** colamos el **código de op
 
 En este **vídeo** se muestra en funcionamiento. Inicialmente todos los **LEDs están apagados**, porque el PC vale 0. Significa que la próxima instrucción a ejecutar es la de la **dirección 0**. Al apretar el pulsador se incrementa y vemos los valores binarios desde 1 hasta 15 en los LEDs. Si apretamos reset el PC inicializa a 0
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/frbPCgFBmeo/0.jpg)](https://www.youtube.com/watch?v=frbPCgFBmeo)
+
+### Ejemplo 2: Visualización del PC en los displays de 7 segmentos
 
 
