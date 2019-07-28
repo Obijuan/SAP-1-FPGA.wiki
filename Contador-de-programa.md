@@ -46,9 +46,9 @@ Cuando llega a 15 y se aprieta el botón, el PC vuelve a 0, porque es de 4 bits,
 
 Si conectamos el **display SPI** de 7 segmentos que pusimos en funcionamiento en el [cuaderno técnico 7](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.7:-Display-SPI-de-4-d%C3%ADgitos-de-7-segmentos), veremos el **valor del PC en hexadecimal** en vez de binario. Usamos la señal **done** que añadimos en el PC para **actualizar el display** con cada cambio del PC. 
 
-(* Circuito *)
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/PC/PC-03.png)
 
-El circuito es igual que el ejemplo 1, pero visualizando el PC en el display en vez de los LEDs
+El circuito es igual que el ejemplo 1, pero visualizando el PC en el display en vez de los LEDs. En este **vídeo** se muestra en funcionamiento. El parpadeo de los dígitos del display es efecto de la cámara. En las pruebas reales se ve perfectamente
 
 (* Vídeo *)
 
