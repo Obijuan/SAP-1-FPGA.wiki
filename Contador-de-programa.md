@@ -44,7 +44,7 @@ Cuando llega a 15 y se aprieta el botón, el PC vuelve a 0, porque es de 4 bits,
 
 ### Ejemplo 2: Visualización del PC en los displays de 7 segmentos
 
-Si conectamos el display SPI de 7 segmentos que pusimos en funcionamiento en el cuaderno técnico x, veremos el valor del PC en exadecimal en vez de binario. Usamos la señal done que añadimos en el PC para actualizar el display con cada cambio del PC. 
+Si conectamos el **display SPI** de 7 segmentos que pusimos en funcionamiento en el [cuaderno técnico 7](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.7:-Display-SPI-de-4-d%C3%ADgitos-de-7-segmentos), veremos el **valor del PC en hexadecimal** en vez de binario. Usamos la señal **done** que añadimos en el PC para **actualizar el display** con cada cambio del PC. 
 
 (* Circuito *)
 
