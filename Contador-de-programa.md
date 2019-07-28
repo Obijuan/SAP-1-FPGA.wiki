@@ -14,7 +14,9 @@ TODO
 
 ## Implementación
 
-TODO
+El **PC** se implementa mediante un **registro de 4 bits**. Su salida se pasa por un **sumador** para incrementarlo en una unidad y se lleva a la **entrada del registro**. El **tic de load** se genera cuando se activa la **entrada CP** y  llegue un **flanco de bajada** en clk#
+
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/PC/PC-01.png)
 
 
 ## Pruebas
