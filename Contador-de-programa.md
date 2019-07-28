@@ -50,5 +50,6 @@ Si conectamos el **display SPI** de 7 segmentos que pusimos en funcionamiento en
 
 El circuito es igual que el ejemplo 1, pero visualizando el PC en el display en vez de los LEDs. En este **vídeo** se muestra en funcionamiento. El parpadeo de los dígitos del display es efecto de la cámara. En las pruebas reales se ve perfectamente
 
-(* Vídeo *)
+[![Click to see the youtube video](http://img.youtube.com/vi/qk2SowAQxbY/0.jpg)](https://www.youtube.com/watch?v=qk2SowAQxbY)
+
 
