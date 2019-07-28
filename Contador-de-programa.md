@@ -29,6 +29,12 @@ Circuitos de **ejemplo** para **probar** el PC. En vez de hacer circuitos indepe
 
 ### Ejemplo 1: Visualización del PC en los LEDs
 
+En este ejemplo colocamos la **unidad de control** y la conectamos al **contador de programa**. Por los LEDs vemos el PC, en binario. Cada vez que **apretamos** el pulsador SW1 se inicia un **ciclo de instrucción** y el PC se incrementa en uno
+
+(* Circuito *)
+
+Por la entrada **opcode** de la **unidad de control** colamos el **código de operación** de una instrucción válida, como por ejemplo LDA (0x0). Si ponemos el de HALT se enciendo un **LED externo** y el PC no se incrementa
+
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
