@@ -38,5 +38,5 @@ Lo **cargamos** y lo **probamos**. En el **vídeo** vemos que el funcionamiento 
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
 
-Nuestro **SAP-1** todavía no hace nada, pero al menos es capaz de **almacenar la dirección de memoria** para leer las instrucciones
+La primera vez que apretamos el pulsador, los LEDs todavía no se encienden porque el MARS ha captura un 0. En la siguiente pulsación ya se ve el 1.Nuestro **SAP-1** todavía no hace nada, pero al menos es capaz de **almacenar la dirección de memoria** para leer las instrucciones
 
