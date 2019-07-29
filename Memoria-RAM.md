@@ -44,7 +44,11 @@ La columna de la izquierda muestra la dirección en hexadecimal. En la siguiente
 
 Circuitos de **ejemplo** para **probar** la memoria RAM. Continuamos con la construcción del SAP-1
 
-### Ejemplo 1: 
+### Ejemplo 1: Visualización de la RAM en el display
+
+Ampliamos el ejemplo 1 del registro MAR **añadiendo la memoria RAM** con el **programa de ejemplo cargado**. Su salida la conectamos al **display SPI** para ver su contenido. La salida del **registro MAR** la sacamos por los **LEDs**. Así en los LEDs vemos la dirección y en el display su contenido
+
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/RAM/RAM-02.png)
 
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
