@@ -13,7 +13,9 @@ TODO
 
 ## Implementación
 
+El Registro MAR se implementa directamente con un **registro de 4 bits**. Su entrada es de 8 bits para conectarlo directamente al **BUS W**, pero sólo se leen los **4 bits de menor peso**. Mediante una AND y una NOT se captura el dato del bus cuando **LM# es 0** y llega un **flanco de subida**
 
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/MAR/MAR-01.png)
 
 ## Pruebas
 
