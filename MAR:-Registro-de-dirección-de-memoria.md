@@ -9,7 +9,7 @@
 
 El **registro MAR** es de **4 bits**, y contiene la **dirección** a la que **acceder a memoria**. Los acceso a memoria son bien para **leer una instrucción** o un **dato**. En ambos casos esta dirección se almacena en el MAR. Cuando se accede para leer una **instrucción**, la dirección se carga desde el **PC**. Cuando es para **acceder a un dato** llega del **registro de Instrucción**
 
-El MAR se **carga** con el dato que hay en el **bus W** cuando la **microorden #LM** está activada (#LM = 0) y llega un **flanco de subda** por el reloj **clk**
+El MAR se **carga** con el dato que hay en el **bus W** cuando la **microorden #LM** está activada (#LM = 0) y llega un **flanco de subida** por el reloj **clk**
 
 ## Bloque
  
