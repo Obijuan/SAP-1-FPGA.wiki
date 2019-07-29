@@ -33,12 +33,11 @@ Para hacer las pruebas utilizaremos el **programa de ejemplo** 10-3 del libro de
 
 ## Implementación
 
-Puesto que es una memoria de sólo lectura, la implementamos desde icestudio con una **tabla de 4 bits de entrada** y **8 de salida**. Como parámetro se introducen las **instrucciones en código máquina** junto a los **datos**
+Puesto que es una memoria de sólo lectura, la implementamos desde icestudio con una **tabla de 4 bits de entrada** y **8 de salida**. Como parámetro se introducen las **instrucciones en código máquina** junto a los **datos**. Esta es la memoria con el programa de ejemplo cargado
 
-(Dibujo)
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/RAM/RAM-01.png)
 
-
-TODO
+La columna de la izquierda muestra la dirección en hexadecimal. En la siguiente columna está su contenido, en hexadecimal también. En algunas líneas se han añadido los caracteres // que permiten añadir comentarios, que no están en la memoria. Son para nosotros
 
 ## Pruebas
 
