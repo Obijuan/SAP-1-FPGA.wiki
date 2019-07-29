@@ -36,7 +36,7 @@ El resto de **entradas de control** del HUB las conectamos a **0**. La entrada d
 
 Lo **cargamos** y lo **probamos**. En el **vídeo** vemos que el funcionamiento es casi igual que el ejemplo 1 del PC: al apretar el pulsador se captura la dirección del PC y se incrementa (que inicialmente es 0). Según apretamos el pulsador veremos en los leds los números de 0 al 15
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+[![Click to see the youtube video](http://img.youtube.com/vi/CMq0I-njxaY/0.jpg)](https://www.youtube.com/watch?v=CMq0I-njxaY)
 
 La primera vez que apretamos el pulsador, los LEDs todavía no se encienden porque el MARS ha captura un 0. En la siguiente pulsación ya se ve el 1.Nuestro **SAP-1** todavía no hace nada, pero al menos es capaz de **almacenar la dirección de memoria** para leer las instrucciones
 
