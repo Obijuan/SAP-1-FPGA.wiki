@@ -34,6 +34,9 @@ Partimos del **ejemplo 1 del PC** y lo ampliamos para añadir el **registro MAR*
 
 El resto de **entradas de control** del HUB las conectamos a **0**. La entrada del MAR se conecta al BUS y le conectamos la **microorden #LM** de la **unidad de control**. Las etiquetas fuxia son el BUS W, las verdes son microórdenes, y las amarillas la señal de reloj del SAP-1
 
+Lo **cargamos** y lo **probamos**. En el **vídeo** vemos que el funcionamiento es casi igual que el ejemplo 1 del PC: al apretar el pulsador se captura la dirección del PC y se incrementa (que inicialmente es 0). Según apretamos el pulsador veremos en los leds los números de 0 al 15
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+
+Nuestro **SAP-1** todavía no hace nada, pero al menos es capaz de **almacenar la dirección de memoria** para leer las instrucciones
 
