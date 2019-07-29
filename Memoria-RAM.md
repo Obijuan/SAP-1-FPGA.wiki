@@ -5,11 +5,7 @@
 
 ## Descripción
 
-El **SAP-1** utiliza una **memoria RAM de 16x8**: 16 direcciones de memoria de 8 bits. En ella se almacenan tanto las **instrucciones** como los **datos**. La dirección de acceso es la que está almacenada en el **registro MAR**. Para volcar al **BUS W** su salida se usa la **microorden CE#**
-
-## Bloque
- 
-TODO
+El **SAP-1** utiliza una **memoria RAM de 16x8**: 16 direcciones de memoria de 8 bits. En ella se almacenan tanto las **instrucciones** como los **datos**. La dirección de acceso es la que está guardada en el **registro MAR**. Para volcar su salida al **BUS W** se usa la **microorden CE#**
 
 ## Programa de pruebas
 
