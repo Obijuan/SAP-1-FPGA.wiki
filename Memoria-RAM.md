@@ -9,6 +9,8 @@ El **SAP-1** utiliza una **memoria RAM de 16x8**: 16 direcciones de memoria de 8
 
 ## Programa de pruebas
 
+Para hacer las pruebas utilizaremos el **programa de ejemplo** 10-3 del libro de referencia "Digital Computer Electronics" que calcula la operación aritmética: 16 + 20 + 24 - 32. En esta **tabla** se muestra el contenido de la memoria
+
 | Dirección | Contenido | Instrucción | Descripción |
 |-----------|-----------|-------------|-------------|
 | 0         |  0x09     | LDA 9       | Cargar en el acumulador A el valor almacenado en la dirección 9 |
@@ -20,10 +22,10 @@ El **SAP-1** utiliza una **memoria RAM de 16x8**: 16 direcciones de memoria de 8
 | 6         |  0x00     | No usado    |  ----  |
 | 7         |  0x00     | No usado    |  ----  | 
 | 8         |  0x00     | No usado    |  ----  |
-| 9         |  0x10     |  Dato       | -----  |
-| 10        |  0x14     |  Dato       | -----  |
-| 11        |  0x18     |  Dato       | -----  |
-| 12        |  0x20     |  Dato       | ----   |
+| 9         |  0x10     |  Dato       | Número 16 en decimal  |
+| 10        |  0x14     |  Dato       | Número 20 en decimal  |
+| 11        |  0x18     |  Dato       | Número 24 en decimal  |
+| 12        |  0x20     |  Dato       | Número 32 en decimal  |
 | 13        |  0x00     | No usado    | ----   |
 | 14        |  0x00     | No usado    | ----   |
 | 15        |  0x00     | No usado    | ----   |
