@@ -53,6 +53,10 @@ Ampliamos el ejemplo 1 del registro MAR **añadiendo la memoria RAM** con el **p
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/RAM/RAM-02.png)
 
 
+TODO
+
+(* Vídeo *)
+
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 
