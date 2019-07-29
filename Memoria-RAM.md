@@ -40,7 +40,7 @@ Puesto que es una memoria de sólo lectura, la implementamos desde icestudio con
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/RAM/RAM-01.png)
 
-La columna de la izquierda muestra la dirección en hexadecimal. En la siguiente columna está su contenido, en hexadecimal también. En algunas líneas se han añadido los caracteres // que permiten añadir comentarios, que no están en la memoria. Son para nosotros
+La columna de la izquierda muestra la **dirección** en hexadecimal. En la siguiente columna está su **contenido**, en hexadecimal también. En algunas líneas se han añadido los caracteres // que permiten añadir **comentarios**, que no están en la memoria. Son para nosotros
 
 ## Pruebas
 
