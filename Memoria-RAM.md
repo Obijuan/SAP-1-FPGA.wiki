@@ -5,6 +5,7 @@
 * [Programa de pruebas](#programa-de-pruebas)
 * [Implementación](#implementaci%C3%B3n)
 * [Pruebas](#pruebas) 
+  * [Ejemplo 1: Visualización de la RAM en el display](#ejemplo-1-visualizaci%C3%B3n-de-la-ram-en-el-display)
 
 ## Descripción
 
