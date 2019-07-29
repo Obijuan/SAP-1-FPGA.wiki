@@ -9,7 +9,24 @@ El **SAP-1** utiliza una **memoria RAM de 16x8**: 16 direcciones de memoria de 8
 
 ## Programa de pruebas
 
-
+| Dirección | Contenido | Instrucción | Descripción |
+|-----------|-----------|-------------|-------------|
+| 0         |  0x09     | LDA 9       | Cargar en el acumulador A el valor almacenado en la dirección 9 |
+| 1         |  0x1A     | ADD 10      | Sumar al acumulador el contenido de la dirección 10 (0xA)      |
+| 2         |  0x1B     | ADD 11      | Sumar al acumulador el contenido de la dirección 11 (0xB)      |
+| 3         |  0x2C     | SUB 12      | Restar al acumulador el contenido de la dirección 12 (0xC)     |
+| 4         |  0xE0     | OUT         | Mostrar el acumulador  |
+| 5         |  0xF0     | HLT         | Detener el procesaador |
+| 6         |  0x00     | No usado    |  ----  |
+| 7         |  0x00     | No usado    |  ----  | 
+| 8         |  0x00     | No usado    |  ----  |
+| 9         |  0x10     |  Dato       | -----  |
+| 10        |  0x14     |  Dato       | -----  |
+| 11        |  0x18     |  Dato       | -----  |
+| 12        |  0x20     |  Dato       | ----   |
+| 13        |  0x00     | No usado    | ----   |
+| 14        |  0x00     | No usado    | ----   |
+| 15        |  0x00     | No usado    | ----   |
 
 ## Implementación
 
