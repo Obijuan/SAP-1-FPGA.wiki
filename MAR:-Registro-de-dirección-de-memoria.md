@@ -27,7 +27,11 @@ Circuitos de **ejemplo** para **probar** el MAR. En vez de hacer circuitos indep
 
 ### Ejemplo 1: Visualización del MAR en los LEDs
 
-Partimos del ejemplo 1 del PC y lo ampliamos para añadir el 
+Partimos del **ejemplo 1 del PC** y lo ampliamos para añadir el **registro MAR**. En este ejemplo visualizamos la dirección del MAR en los LEDs. **Añadimos el BUS W** y conectamos el **PC al slot 0**. La **microórden EP** la conectamos al HUB del bus para volcar el contenido del PC cuando lo indique la unidad de control
+
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/MAR/MAR-02.png)
+
+El resto de **entradas de control** del HUB las conectamos a **0**. La entrada del MAR se conecta al BUS y le conectamos la **microorden #LM** de la **unidad de control**. Las etiquetas fuxia son el BUS W, las verdes son microórdenes, y las amarillas la señal de reloj del SAP-1
 
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
