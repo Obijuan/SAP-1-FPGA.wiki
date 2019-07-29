@@ -10,7 +10,7 @@ El **SAP-1** utiliza una **memoria RAM de 16x8**: 16 direcciones de memoria de 8
 
 ## Programa de pruebas
 
-Para hacer las pruebas utilizaremos el **programa de ejemplo** 10-3 del libro de referencia "Digital Computer Electronics" que calcula la operación aritmética: 16 + 20 + 24 - 32. En esta **tabla** se muestra el contenido de la memoria
+Para hacer las pruebas utilizaremos el **programa de ejemplo** 10-3 del libro de referencia "Digital Computer Electronics" que calcula la operación aritmética: 16 + 20 + 24 - 32. En esta **tabla** se muestra el **contenido de la memoria**
 
 | Dirección | Contenido | Instrucción | Descripción |
 |-----------|-----------|-------------|-------------|
