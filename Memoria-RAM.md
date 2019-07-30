@@ -57,8 +57,6 @@ En este **vídeo** se muestra en funcionamiento. Cada vez que se aprieta el **pu
 
 [![Click to see the youtube video](http://img.youtube.com/vi/dQ0nlXowjrQ/0.jpg)](https://www.youtube.com/watch?v=dQ0nlXowjrQ)
 
-https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/RAM/RAM-03.png
-
 ### Ejemplo 2: Visualización de la RAM por el puerto serie
 
 Este es el mismo **ejemplo** pero mostrando el contenido de la memoria a través del **puerto seri**e, en vez de usar el display SPI. En un terminal de comunicaciones con vista hexadecimal veremos cómo llegan todos los bytes almacenados en la memoria, cada vez que se aprieta el botón 1
@@ -69,4 +67,4 @@ En este **vídeo** se ve en funcionamiento
 
 [![Click to see the youtube video](http://img.youtube.com/vi/Scxroc1P4E4/0.jpg)](https://www.youtube.com/watch?v=Scxroc1P4E4)
 
-
+**¡La memomria de nuestro SAP-1 ya funciona! :-)**
