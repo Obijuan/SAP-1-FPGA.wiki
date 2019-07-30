@@ -52,11 +52,8 @@ Ampliamos el ejemplo 1 del registro MAR **añadiendo la memoria RAM** con el **p
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/RAM/RAM-02.png)
 
+En este vídeo se muestra en funcionamiento. Cada vez que se aprieta el pulsador se accede a la siguiente dirección de memoria, cuyo contenido se ve en el display. El parpadeo del display es efecto de la cámara. Al natural no se aprecia
 
-TODO
-
-(* Vídeo *)
-
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/dQ0nlXowjrQ/0.jpg)](https://www.youtube.com/watch?v=dQ0nlXowjrQ)
 
 
