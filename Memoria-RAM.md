@@ -6,6 +6,7 @@
 * [Implementación](#implementaci%C3%B3n)
 * [Pruebas](#pruebas) 
   * [Ejemplo 1: Visualización de la RAM en el display](#ejemplo-1-visualizaci%C3%B3n-de-la-ram-en-el-display)
+  * [Ejemplo 2: Visualización de la RAM por el puerto serie](#ejemplo-2-visualizaci%C3%B3n-de-la-ram-por-el-puerto-serie)
 
 ## Descripción
 
@@ -63,3 +64,5 @@ https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/RAM/RAM-03.png
 Este es el mismo **ejemplo** pero mostrando el contenido de la memoria a través del **puerto seri**e, en vez de usar el display SPI. En un terminal de comunicaciones con vista hexadecimal veremos cómo llegan todos los bytes almacenados en la memoria, cada vez que se aprieta el botón 1
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/RAM/RAM-03.png)
+
+
