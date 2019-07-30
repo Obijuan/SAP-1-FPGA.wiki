@@ -65,4 +65,8 @@ Este es el mismo **ejemplo** pero mostrando el contenido de la memoria a través
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/RAM/RAM-03.png)
 
+En este **vídeo** se ve en funcionamiento
+
+[![Click to see the youtube video](http://img.youtube.com/vi/Scxroc1P4E4/0.jpg)](https://www.youtube.com/watch?v=Scxroc1P4E4)
+
 
