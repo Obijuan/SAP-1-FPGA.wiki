@@ -43,7 +43,7 @@ Una vez ejecutada la instrucción HALT (código de operación 0xF0) sólo se pue
 
 ### Ejemplo 2: Visualización del IR en display y PC en los LEDs
 
-Este es el mismo ejemplo anterior, pero mostrando el registro IR en el display. El contenido del PC se muestra en los LEDs. Hay que tener en cuenta que tras un ciclo de instrucción, el PC siempre apunta a la siguiente instrucción
+Este es el mismo ejemplo anterior, pero mostrando el **registro IR en el display**. El contenido del **PC** se muestra en los **LEDs**. Hay que tener en cuenta que tras un ciclo de instrucción, el PC siempre apunta a la **siguiente instrucción**
 
 (* Dibujo *)
 
