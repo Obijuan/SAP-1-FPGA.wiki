@@ -11,4 +11,5 @@
 3. [Contador de programa (PC)](https://github.com/Obijuan/SAP-1-FPGA/wiki/Contador-de-programa)  
 4. [MAR: Registro de dirección de memoria](https://github.com/Obijuan/SAP-1-FPGA/wiki/MAR:-Registro-de-direcci%C3%B3n-de-memoria)  
 5. [Memoria RAM](https://github.com/Obijuan/SAP-1-FPGA/wiki/Memoria-RAM)  
-6. [Registro de instrucción (IR)](https://github.com/Obijuan/SAP-1-FPGA/wiki/Registro-de-instrucci%C3%B3n-(IR))
+6. [Registro de instrucción (IR)](https://github.com/Obijuan/SAP-1-FPGA/wiki/Registro-de-instrucci%C3%B3n-(IR))  
+7. [Registro A (Acumulador)](https://github.com/Obijuan/SAP-1-FPGA/wiki/Registro-A-(Acumulador))
