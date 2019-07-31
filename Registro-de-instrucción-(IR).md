@@ -5,11 +5,7 @@
 
 ## Descripción
 
-TODO
-
-## Bloque
-
-TODO
+El **registro de instrucción** almacena la **instrucción** apuntada por el contador de programa (PC), para ser **ejecutada**. Con la **microorden LI#** se captura el dato del bus en este registro, al llegar un f**lanco de subida** en clk. La unidad de control activa también **CE#** para que la memoria vuelque al BUS la instrucción
 
 ## Implementación
 
