@@ -32,5 +32,6 @@ Añadimos a nuestro ejemplo 1 de la memoria el **registro de instrucción**. Usa
 
 La instrucción almacenada en la **RAM** se envía al bus por el slot 1, usando la etiqueta **RAM[7:0]**. La entrada del IR se conecta al bus directamente (etiqueta W[7:0]) y por su entrada LI# se conecta la **microorden LI#** de la unidad de control. La salida de IR se lleva a los **LEDs** para visualizar la instrucción
 
+El **código de operación** de la instrucción almacenada en IR se lleva a la entrada de la **unidad de control**, a través de la etiqueta op[3:0]. Ahora ya puede generar las microórdenes necesarias para **ejecutar la instrucción** leída desde la memoria
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
