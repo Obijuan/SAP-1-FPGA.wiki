@@ -49,7 +49,7 @@ Este es el mismo ejemplo anterior, pero mostrando el **registro IR en el display
 
 Lo **cargamos** y lo **probamos**. En este **vídeo** lo vemos en funcionamiento. Al ejecutarse HALT, en el display vemos su código de operación: 0xF0 y el PC tiene el valor binario 6, ya que está apuntando a la dirección de la siguiente instrucción
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/kaKooDcev6g/0.jpg)](https://www.youtube.com/watch?v=kaKooDcev6g)
 
 
 
