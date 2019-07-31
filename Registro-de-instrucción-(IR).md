@@ -34,4 +34,6 @@ La instrucción almacenada en la **RAM** se envía al bus por el slot 1, usando 
 
 El **código de operación** de la instrucción almacenada en IR se lleva a la entrada de la **unidad de control**, a través de la etiqueta op[3:0]. Ahora ya puede generar las microórdenes necesarias para **ejecutar la instrucción** leída desde la memoria
 
+En este **vídeo** lo vemos en funcionamiento. Cada vez que **apretamos el pulsador** se **carga** la siguiente **instrucción** desde la memoria al **registro IR** y se muestra en binario en los **LEDs**. En los 4 bits superiores vemos el código de operación. Con la sexta pulsación se ejecuta **HALT**, se enciende el **LED externo** rojo y se para la ejecución
+
 [![Click to see the youtube video](http://img.youtube.com/vi/VCw9PQaPLIU/0.jpg)](https://www.youtube.com/watch?v=VCw9PQaPLIU)
