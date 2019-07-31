@@ -23,7 +23,8 @@ También se le ha añadido la salida **changed** para visualizar su contenido f�
 
 Circuitos de **ejemplo** para **probar** el registro A. Continuamos con la **construcción del SAP-1**
 
-### Ejemplo 1: 
+### Ejemplo 1: Visualizando el acumulador en los LEDs
+
 
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
