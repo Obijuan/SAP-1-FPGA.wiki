@@ -37,3 +37,5 @@ El **código de operación** de la instrucción almacenada en IR se lleva a la e
 En este **vídeo** lo vemos en funcionamiento. Cada vez que **apretamos el pulsador** se **carga** la siguiente **instrucción** desde la memoria al **registro IR** y se muestra en binario en los **LEDs**. En los 4 bits superiores vemos el código de operación. Con la sexta pulsación se ejecuta **HALT**, se enciende el **LED externo** rojo y se para la ejecución
 
 [![Click to see the youtube video](http://img.youtube.com/vi/VCw9PQaPLIU/0.jpg)](https://www.youtube.com/watch?v=VCw9PQaPLIU)
+
+Una vez ejecutada la instrucción HALT (código de operación 0xF0) sólo se puede volver a empezar haciendo un **reset de la placa**. **Nuestro SAP-1 ya es capaz de cargar las instrucciones de un programa**, una a una, y distinguirlas. Aunque de momento **sólo sabe cómo ejecutar HALT**
