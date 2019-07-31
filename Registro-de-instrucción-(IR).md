@@ -16,13 +16,17 @@ La implementación del regitro IR es similar a la del MAR. Se usa un **registro 
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/IR/IR-01.png)
 
-Adicionalmente se añade la **salida changed** que emite un **tic** cuando se ha **cargado un valor** en este registro. Esto nos permite conectar el display SPI fácilmente para mostrar su contenido
+Adicionalmente se añade la **salida changed** que emite un **tic** cuando se ha **cargado un valor** en este registro. Esto nos permite conectar el display SPI fácilmente para mostrar su contenido, o bien enviarlo por el puerto serie para visualizarlo en el ordenador
 
 ## Pruebas
 
 Circuitos de **ejemplo** para **probar** el registro de instrucción. Continuamos con la **construcción del SAP-1**
 
 ### Ejemplo 1: Visualización del IR en los LEDs
+
+Añadimos a nuestro ejemplo 1 de la memoria el **registro de instrucción**. Usamos la **microorden CE#** para **volcar** al **bus W** la instrucción almacenada en la memoria. Esta señal la conectamos a la **entrada CS1** del **HUB del bus** mediante una puerta not (ya que es activa a nivel bajo)
+
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/IR/IR-02.png)
 
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
