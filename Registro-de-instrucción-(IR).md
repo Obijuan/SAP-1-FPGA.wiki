@@ -30,5 +30,7 @@ Añadimos a nuestro ejemplo 1 de la memoria el **registro de instrucción**. Usa
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/IR/IR-02.png)
 
+La instrucción almacenada en la **RAM** se envía al bus por el slot 1, usando la etiqueta **RAM[7:0]**. La entrada del IR se conecta al bus directamente (etiqueta W[7:0]) y por su entrada LI# se conecta la **microorden LI#** de la unidad de control. La salida de IR se lleva a los **LEDs** para visualizar la instrucción
+
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
