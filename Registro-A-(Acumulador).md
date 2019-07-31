@@ -9,10 +9,11 @@
 
 El **registro A** es de 8 bits, y es accesible desde nuestros programas. Mediante la **instrucción LDA** cargamos un valor en A desde memoria. Este registros sirve para almacenar los resultados de las operaciones (por eso se llama acumulador) y mostrarlas luego en el dispositivo de salida
 
-El acumulador se carga desde el **BUS W** cuando se recibe la **microorden LA#** y llega un **flanco de subida** por el reloj (clk)
+El acumulador se carga desde el **BUS W** cuando se recibe la **microorden LA#** y llega un **flanco de subida** por el reloj (clk). Previamente en el bus se habrá volcado bien el dato a cargar de memoria (LDA) o bien el resultado de una operación en la ALU (ADD, SUB)
 
 ## Implementación
 
+TODO
 
 ## Pruebas
 
