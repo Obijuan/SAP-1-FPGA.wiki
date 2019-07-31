@@ -51,5 +51,13 @@ Lo **cargamos** y lo **probamos**. En este **vídeo** lo vemos en funcionamiento
 
 [![Click to see the youtube video](http://img.youtube.com/vi/kaKooDcev6g/0.jpg)](https://www.youtube.com/watch?v=kaKooDcev6g)
 
+### Ejemplo 3: Visualización del IR por el puerto serie
 
+Este es el mismo ejemplo, pero mostrando el **registro IR** por el **puerto serie** en vez del display SPI. Es muy útil para hacer pruebas si no se dispone del display. Por los LEDs se muestra el PC
+
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/IR/IR-04.png)
+
+En este **vídeo** lo vemos en acción:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
