@@ -4,7 +4,7 @@
 * TODO
 * [Implementación](#implementaci%C3%B3n)
 * [Pruebas](https://github.com/Obijuan/SAP-1-FPGA/wiki/Registro-de-instrucci%C3%B3n-(IR)#pruebas)
-  * []()
+  * [Ejemplo 1: Visualización del IR en los LEDs](#ejemplo-1-visualizaci%C3%B3n-del-ir-en-los-leds)
 
 ## Descripción
 
