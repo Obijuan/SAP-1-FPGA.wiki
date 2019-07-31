@@ -59,5 +59,5 @@ Este es el mismo ejemplo, pero mostrando el **registro IR** por el **puerto seri
 
 En este **vídeo** lo vemos en acción:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/eGrOPyBdGU0/0.jpg)](https://www.youtube.com/watch?v=eGrOPyBdGU0)
 
