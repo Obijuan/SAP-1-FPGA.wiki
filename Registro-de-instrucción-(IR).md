@@ -45,7 +45,9 @@ Una vez ejecutada la instrucción HALT (código de operación 0xF0) sólo se pue
 
 Este es el mismo ejemplo anterior, pero mostrando el **registro IR en el display**. El contenido del **PC** se muestra en los **LEDs**. Hay que tener en cuenta que tras un ciclo de instrucción, el PC siempre apunta a la **siguiente instrucción**
 
-(* Dibujo *)
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/IR/IR-03.png)
+
+Lo **cargamos** y lo **probamos**. En este **vídeo** lo vemos en funcionamiento. Al ejecutarse HALT, en el display vemos su código de operación: 0xF0 y el PC tiene el valor binario 6, ya que está apuntando a la dirección de la siguiente instrucción
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
