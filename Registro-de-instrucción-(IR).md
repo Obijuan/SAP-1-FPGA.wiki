@@ -11,11 +11,15 @@ El **registro RI es de 8 bits**, ya que las instrucciones del SAP-1 son de 8 bit
 
 ## Implementación
 
-TODO
+La implementación del regitro IR es similar a la del MAR. Se usa un **registro de 8 bits** que emite un tic por su entrada de load cuando la **señal LI# está a cero** y llegue un **flanco de subida por clk_in**. Su salida se saca directamente
+
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/IR/IR-01.png)
+
+Adicionalmente se añade la **salida changed** que emite un **tic** cuando se ha **cargado un valor** en este registro. Esto nos permite conectar el display SPI fácilmente para mostrar su contenido
 
 ## Pruebas
 
-Circuitos de **ejemplo** para **probar** el registro de instrucción. Continuamos con la construcción del SAP-1
+Circuitos de **ejemplo** para **probar** el registro de instrucción. Continuamos con la **construcción del SAP-1**
 
 ### Ejemplo 1: Visualización del IR en los LEDs
 
