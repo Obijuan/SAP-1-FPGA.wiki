@@ -13,7 +13,11 @@ El acumulador se carga desde el **BUS W** cuando se recibe la **microorden LA#**
 
 ## Implementación
 
-TODO
+El **acumulador** se implementa igual que el registro IR, pero cambiando el nombre de la microorden. Está compuesto de un **registro de 8 bits** y la lógica para leer el dato del BUS cuando la microorden LA# sea 0 y llegue un flanco de subida por clk
+
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/ACC/ACC-01.png)
+
+También se le ha añadido la salida **changed** para visualizar su contenido fácilmente bien por el **puerto serie** o por el **display SPI**, facilitando la depuración del hardware
 
 ## Pruebas
 
