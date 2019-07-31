@@ -57,7 +57,7 @@ Este es el mismo ejemplo, pero mostrando el **registro IR** por el **puerto seri
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/IR/IR-04.png)
 
-En este **vídeo** lo vemos en acción:
+En este **vídeo** lo vemos en acción. En el terminal del **Script Communicator** vemos las **6 instrucciones**: 09, 1A, 1B, 2C, E0 y  F0:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/eGrOPyBdGU0/0.jpg)](https://www.youtube.com/watch?v=eGrOPyBdGU0)
 
