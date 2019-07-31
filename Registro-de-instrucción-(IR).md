@@ -39,3 +39,14 @@ En este **vídeo** lo vemos en funcionamiento. Cada vez que **apretamos el pulsa
 [![Click to see the youtube video](http://img.youtube.com/vi/VCw9PQaPLIU/0.jpg)](https://www.youtube.com/watch?v=VCw9PQaPLIU)
 
 Una vez ejecutada la instrucción HALT (código de operación 0xF0) sólo se puede volver a empezar haciendo un **reset de la placa**. **Nuestro SAP-1 ya es capaz de cargar las instrucciones de un programa**, una a una, y distinguirlas. Aunque de momento **sólo sabe cómo ejecutar HALT**
+
+### Ejemplo 2: Visualización del IR en display y PC en los LEDs
+
+Este es el mismo ejemplo anterior, pero mostrando el registro IR en el display. El contenido del PC se muestra en los LEDs. Hay que tener en cuenta que tras un ciclo de instrucción, el PC siempre apunta a la siguiente instrucción
+
+(* Dibujo *)
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+
+
