@@ -20,7 +20,7 @@ La implementación del **registro B** es exactamente igual que la del registro A
 
 ## Pruebas
 
-TODO
+Circuitos de **ejemplo** para **probar** el registro B. Continuamos con la **construcción del SAP-1**
 
 ### Programa de prueba
 
