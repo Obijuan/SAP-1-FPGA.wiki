@@ -8,6 +8,10 @@
 
 ## Descripción
 
+El **registro B** es de **8 bits** y se usa para **cargar datos desde memoria** para realizar **operaciones** con el registro A: sumas y restas. Es un registro que NO se usa explícitamente desde una instrucción, sino que es **interno**. Se carga desde el **BUS W** con la microorden LB#
+
+
+
 TODO
 
 ## Implementación
