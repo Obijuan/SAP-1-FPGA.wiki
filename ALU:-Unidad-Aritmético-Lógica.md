@@ -31,11 +31,21 @@ Circuitos de **ejemplo** para **probar** la ALU. Continuamos con la **construcci
 
 ### Programa de pruebas
 
-Para probar la ALU usaremos este programa de ejemplo, que suma 8 al acumulador (inicialmente, después de reset A vale 0) y luego le resta 1. Así, el registro A valdrá 0 inicialmente, luego 8 y por último 7
+Para **probar** la ALU usaremos este **programa de ejemplo**, que suma **8** al acumulador (inicialmente, después de reset A vale 0) y luego le resta **1**. Así, el **registro A** valdrá **0** inicialmente, luego **8** y por último **7**
 
+| Dirección | Contenido | Instrucción | Descripción |
+|-----------|-----------|-------------|-------------|
+|  0        |  13       |  ADD 3      | Sumar el contenido de la dirección 3 (0x08) al registro A |
+|  1        |  24       |  SUB 4      | Restar el contenido de la dirección 4 (0x01) del registro A |
+|  2        |  F0       |  HLT        | Parar la ejecución y terminar |
+|  3        |  08       |  Dato       | Dato almacenado en la dirección 3 |
+|  4        |  01       |  Dato       | Dato almacenado en la dirección 4 |
 
+El programa ocupa **5 bytes**. Los tres primeros son instrucciones y los dos segundos datos. La memoria en Icestudio la configuraremos de la siguiente manera:
 
-### Ejemplo 1: 
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/ALU/ALU-02.png)
+
+### Ejemplo 1: Prueba de la ALU
 
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
