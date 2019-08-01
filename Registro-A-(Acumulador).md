@@ -47,5 +47,7 @@ Continuamos con la **construcción del SAP-1**. En este ejemplo añadimos el **r
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/ACC/ACC-03.png)
 
+En la **memoria** metemos el programa anterior, que carga dos valores en A y luego termina. Inicialmente los LEDs están apagado. Al **apretar el pulsador** se ejecuta la **instrucción LDA 3** y se carga en A el **valor 0xAA**, que es el que está en la dirección 3. Lo vemos en los LEDs
+
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
