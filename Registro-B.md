@@ -24,17 +24,21 @@ Circuitos de **ejemplo** para **probar** el registro B. Continuamos con la **con
 
 ### Programa de prueba
 
-TODO
+En la **primera fase** de la **ejecución** de las instrucciones **ADD** y **SUB**, se carga el **registro B** con el dato indicado en la dirección del argumento. En este **programa de prueba** se usan ambas instrucciones para comprobar si dos valores se cargan correctamente en el registro B. El **programa** es:
 
 | Dirección | Contenido | Instrucción | Descripción |
 |-----------|-----------|-------------|-------------|
-|  0        |  03       |  LDA 3      | Cargar en el registro A el valor contenido en la dirección 3 (0xAA) |
-|  1        |  04       |  LDA 4      | Cargar en el registro A el valor contenido en la dirección 4 (0x55) |
+|  0        |  13       |  ADD 3      | Sumar el contenido de la dirección 3 (0xC0) al registro A |
+|  1        |  24       |  SUB 4      | Restar el contenido de la dirección 4 (0x03) del registro A |
 |  2        |  F0       |  HLT        | Parar la ejecución y terminar |
-|  3        |  AA       |  Dato       | Dato almacenado en la dirección 3 |
-|  4        |  55       |  Dato       | Dato almacenado en la dirección 4 |
+|  3        |  C0       |  Dato       | Dato almacenado en la dirección 3 |
+|  4        |  03       |  Dato       | Dato almacenado en la dirección 4 |
 
+El programa no funciona porque todavía no están implementadas las instrucciones ADD y SUB. Simplemente nos servirá para **comprobar** que se **cargan** los valores correctos (0xC0 y 0x03) en el **registro B**. Con la primera instrucción se carga 0xC0 en el registro B. Con la segunda 0x03. Y por último termina
+
+El programa ocupa **5 bytes**. Los tres primeros son instrucciones y los dos segundos datos. La memoria en Icestudio la configuraremos de la siguiente manera:
+
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/Reg-B/Reg-B-03.png)
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
-
 
