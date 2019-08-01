@@ -5,6 +5,7 @@
 * [Implementación](#implementaci%C3%B3n)
 * [Pruebas](#pruebas)
   * [Programa de prueba](#programa-de-prueba)
+  * [Visualizando el acumulador en los LEDs](#ejemplo-1-visualizando-el-acumulador-en-los-leds)
 
 ## Descripción
 
