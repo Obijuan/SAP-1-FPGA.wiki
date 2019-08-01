@@ -14,3 +14,4 @@
 6. [Registro de instrucción (IR)](https://github.com/Obijuan/SAP-1-FPGA/wiki/Registro-de-instrucci%C3%B3n-(IR))  
 7. [Registro A (Acumulador)](https://github.com/Obijuan/SAP-1-FPGA/wiki/Registro-A-(Acumulador))  
 8. [Registro B](https://github.com/Obijuan/SAP-1-FPGA/wiki/Registro-B)  
+9. [ALU: Unidad Aritmético-Lógica](https://github.com/Obijuan/SAP-1-FPGA/wiki/ALU:-Unidad-Aritm%C3%A9tico-L%C3%B3gica)  
