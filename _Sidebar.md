@@ -15,3 +15,4 @@
 7. [Registro A (Acumulador)](https://github.com/Obijuan/SAP-1-FPGA/wiki/Registro-A-(Acumulador))  
 8. [Registro B](https://github.com/Obijuan/SAP-1-FPGA/wiki/Registro-B)  
 9. [ALU: Unidad Aritmético-Lógica](https://github.com/Obijuan/SAP-1-FPGA/wiki/ALU:-Unidad-Aritm%C3%A9tico-L%C3%B3gica)  
+10. [Puerto de salida (OUT](https://github.com/Obijuan/SAP-1-FPGA/wiki/Puerto-de-salida-(OUT))  
