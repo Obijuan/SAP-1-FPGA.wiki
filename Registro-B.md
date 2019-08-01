@@ -14,7 +14,9 @@ Cada vez que se ejecuta una **instrucción de suma** (ADD) o de **resta** (SUB) 
 
 ## Implementación
 
-TODO
+La implementación del **registro B** es exactamente igual que la del registro A. Sólo se ha cambiado el nombre de la microorden de carga: **LB#**
+
+(* Circuito *)
 
 ## Pruebas
 
