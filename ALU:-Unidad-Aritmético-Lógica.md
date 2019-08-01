@@ -7,6 +7,7 @@
  
 ## Descripción
 
+La **ALU** es un **circuito combinacional** que tiene dos operandos de entrada: A y B, y es capaz de ejecutar dos operaciones diferente. Según lo que indique la microorden SU, se realiza bien la operación de suma: A+B o bien la operación de resta A-B
 
 ## Implementación
 
