@@ -5,6 +5,7 @@
 * [Implementación](#implementaci%C3%B3n)
 * [Pruebas](#pruebas)
   * [Programa de prueba](#programa-de-prueba)
+  * [Ejemplo 1: Visualizando el registro B en los LEDs](#ejemplo-1-visualizando-el-registro-b-en-los-leds)
 
 ## Descripción
 
