@@ -19,6 +19,11 @@ La única diferencia entre A+B y A-B es el **signo de B**. En el primer caso se 
 
 ## Implementación
 
+Esta **ALU** de dos operaciones se implementa mediante un **sumador de 8 bits**, al que le llegan el **operador A** y por el otro lado bien **B** ó bien **-B**. Un **multiplexor de 2 a 1** de 8 bits selecciona el operador B. 
+
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/ALU/ALU-01.png)
+
+Al multiplexor le llegan directmente el **operador B**, y por la otra entrada el **complemento a 2 de B**, que se calcula **negando** todos los bits de B, usando una **puerta NOT de 8 bits**, y luego sumando 1. Es la **microorden SU** la que se usa para realizar esta selección
 
 ## Pruebas
 
