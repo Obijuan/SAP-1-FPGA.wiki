@@ -49,5 +49,8 @@ Continuamos con la **construcción del SAP-1**. En este ejemplo añadimos el **r
 
 En la **memoria** metemos el programa anterior, que carga dos valores en A y luego termina. Inicialmente los LEDs están apagado. Al **apretar el pulsador** se ejecuta la **instrucción LDA 3** y se carga en A el **valor 0xAA**, que es el que está en la dirección 3. Lo vemos en los LEDs
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/dETt7wMrI5I/0.jpg)](https://www.youtube.com/watch?v=dETt7wMrI5I)
 
+Con la **segunda pulsación** se ejecuta la **instrucción LDA 4**, que carga en A el **valor 0x55** y lo vemos también en los LEDs. Al apretar la tercera vez se **ejecuta HALT** y el procesador termina. Se enciende el **LED rojo** externo para indicar que ha parado. Si apretamos **reset** volvemos a comenzar
+
+¡Nuestro SAP-1 ya ejecuta correctamente las instrucciones LDA! :-)
