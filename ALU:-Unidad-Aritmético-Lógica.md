@@ -51,7 +51,10 @@ Añadimos la **ALU** a nuestro SAP-1. Los operandos A y B llegan de los registro
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/ALU/ALU-03.png)
 
-La salida del **acumulador A** lo mostramos por los **LEDs**, para comprobar si las operaciones se están realizando correctamente. Lo **cargamos** y lo probamos. Efectivamente aparece el número 8 (en binario) en los LEDs, y luego el 7. ¡La suma y la resta funcionan!
+La salida del **acumulador A** lo mostramos por los **LEDs**, para comprobar si las operaciones se están realizando correctamente. Lo **cargamos** y lo probamos. Efectivamente aparece el número 8 (en binario) en los LEDs, y luego el 7. **¡La suma y la resta funcionan!**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/XQWWyOo3TpU/0.jpg)](https://www.youtube.com/watch?v=XQWWyOo3TpU)
+
+¡Nuestro SAP-1 está casi terminado! Ejecuta las instrucciones LDA, ADD, SUB y HLT
+
 
