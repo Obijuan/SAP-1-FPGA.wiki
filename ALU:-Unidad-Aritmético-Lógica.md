@@ -5,6 +5,7 @@
 * [Implementación](#implementaci%C3%B3n)
 * [Pruebas](#pruebas)
   * [Programa de pruebas](#programa-de-pruebas)
+  * [Ejemplo 1: Prueba de la ALU](#ejemplo-1-prueba-de-la-alu)
  
 ## Descripción
 
