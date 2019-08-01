@@ -29,6 +29,12 @@ Al multiplexor le llegan directmente el **operador B**, y por la otra entrada el
 
 Circuitos de **ejemplo** para **probar** la ALU. Continuamos con la **construcción del SAP-1**
 
+### Programa de pruebas
+
+Para probar la ALU usaremos este programa de ejemplo, que suma 8 al acumulador (inicialmente, después de reset A vale 0) y luego le resta 1. Así, el registro A valdrá 0 inicialmente, luego 8 y por último 7
+
+
+
 ### Ejemplo 1: 
 
 
