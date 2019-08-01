@@ -43,5 +43,9 @@ El programa ocupa **5 bytes**. Los tres primeros son instrucciones y los dos seg
 
 ### Ejemplo 1: Visualizando el registro B en los LEDs
 
+**Ampliamos** nuestro **SAP-1** para añadirle el **registro B**, cuya salida conectamos a los LEDs para comprobar si está funcionando correctamente. Lo conectamos al **BUS W** y a la microorden **LB#** de la **unidad de control**. **Reordenamos** un poco el circuito:
+
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/Reg-B/Reg-B-04.png)
+
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
