@@ -23,6 +23,22 @@ También se le ha añadido la salida **changed** para visualizar su contenido f�
 
 Circuitos de **ejemplo** para **probar** el registro A. Continuamos con la **construcción del SAP-1**
 
+### Programa de prueba
+
+Con el acumulador implementado ya podemos **ejecutar** nuestra **segunda instrucción: LDA**. Esta instrucción accede a la dirección de memoria indicada como argumento y su valor lo carga en el **registro A**. El **programa de prueba** que colocamos en la **memoria**  es el siguiente:
+
+| Dirección | Contenido | Instrucción | Descripción |
+|-----------|-----------|-------------|-------------|
+|  0        |  03       |  LDA 3      | Cargar en el registro A el valor contenido en la dirección 3 (0xAA) |
+|  1        |  04       |  LDA 4      | Cargar en el registro A el valor contenido en la dirección 4 (0x55) |
+|  2        |  F0       |  HLT        | Parar la ejecución y terminar |
+|  3        |  AA       |  Dato       | Dato almacenado en la dirección 3 |
+|  4        |  55       |  Dato       | Dato almacenado en la dirección 4 |
+
+Ocupa **5 bytes**. De ellos los tres primeros se corresponden con instrucciones, y los dos últimos son datos. El programa carga primero el valor 0xAA en el registro A, luego carga el valor 0x55 y finalmente termina. El aspecto de la memoria es el siguiente:
+
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/ACC/ACC-02.png)
+
 ### Ejemplo 1: Visualizando el acumulador en los LEDs
 
 
