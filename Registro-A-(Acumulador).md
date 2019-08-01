@@ -43,7 +43,9 @@ Ocupa **5 bytes**. De ellos los tres primeros se corresponden con instrucciones,
 
 ### Ejemplo 1: Visualizando el acumulador en los LEDs
 
+Continuamos con la **construcción del SAP-1**. En este ejemplo añadimos el **registro A** y su salida la conectamos a los **LEDs** para visualizarlo. El registro de instrucción (IR) lo conectamos al BUS W usando la microorden #EI. El registro A lee los datos del BUS W y se conecta a la microorden #LA
 
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/ACC/ACC-03.png)
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
