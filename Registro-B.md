@@ -40,5 +40,7 @@ El programa ocupa **5 bytes**. Los tres primeros son instrucciones y los dos seg
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/Reg-B/Reg-B-03.png)
 
+### Ejemplo 1: Visualizando el registro B en los LEDs
+
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
