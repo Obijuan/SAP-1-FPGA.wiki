@@ -49,8 +49,8 @@ El programa ocupa **5 bytes**. Los tres primeros son instrucciones y los dos seg
 
 En la **memoria** metemos el programa anterior, que **carga dos valores en B** y luego termina. Inicialmente los LEDs están apagados. Al apretar el pulsador se ejecuta la **instrucción ADD 3** y se carga en B el valor **0xC0**, que es el que está en la dirección 3. Lo vemos en los LEDs
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/1xQZCH-ztjM/0.jpg)](https://www.youtube.com/watch?v=1xQZCH-ztjM)
 
 Con la segunda pulsación se ejecuta la **instrucción SUB 4**, que carga en **B** el **valor 0x03** y lo vemos también en los LEDs. Al apretar la tercera vez se **ejecuta HALT** y el procesador termina. Se enciende el LED rojo externo para indicar que ha parado. Si apretamos reset volvemos a comenzar
 
-¡Nuestro SAP-1 sigue avanzando! :-)
+Este programa de pruebas no es espectacular, pero... ¡Nuestro SAP-1 sigue avanzando! :-)
