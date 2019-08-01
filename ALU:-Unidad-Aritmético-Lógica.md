@@ -47,6 +47,11 @@ El programa ocupa **5 bytes**. Los tres primeros son instrucciones y los dos seg
 
 ### Ejemplo 1: Prueba de la ALU
 
+Añadimos la **ALU** a nuestro SAP-1. Los operandos A y B llegan de los registros A y B respectivamente. La conectamos también al **bus W**, a través del slot 3 y con la activación de la **microorden EU**. Conectamos la **microorden SU** de la unidad de control a la ALU
+
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/ALU/ALU-03.png)
+
+La salida del **acumulador A** lo mostramos por los **LEDs**, para comprobar si las operaciones se están realizando correctamente. Lo **cargamos** y lo probamos. Efectivamente aparece el número 8 (en binario) en los LEDs, y luego el 7. ¡La suma y la resta funcionan!
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
