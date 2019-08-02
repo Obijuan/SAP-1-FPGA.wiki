@@ -11,6 +11,10 @@ El SAP-1 dispone de un **puerto de salida de 8 bits**, denominado **OUT**. Le pe
 
 ## Implementación
 
+Se implementa igual que **cualquiera de los registros** anteriores. De hecho, un puerto de salida no es más que un registro. Al recibirse la microorden LO# y llegar un flanco de subida por clk se carga con el valor del bus W. Este puerto es de **8 bits**
+
+(* Circuito *)
+
 ## Pruebas
 
 Circuitos de **ejemplo** para **probar** el puerto de salida. Finalizamos la **construcción del SAP-1**
