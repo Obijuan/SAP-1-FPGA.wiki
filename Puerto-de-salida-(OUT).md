@@ -24,6 +24,27 @@ Circuitos de **ejemplo** para **probar** el puerto de salida. Finalizamos la **c
 
 ### Programa de pruebas
 
+Para hacer las **pruebas** utilizaremos el **programa de ejemplo** 10-3 del libro de referencia "Digital Computer Electronics" que calcula la operación aritmética: 16 + 20 + 24 - 32. Pero añadimos más **instrucciones OUT** para ver los **resultados intermedios**. El código máquina se muestra en **tabla**
+
+| Dirección | Contenido | Instrucción | Descripción |
+|-----------|-----------|-------------|-------------|
+| 0         |  0x09     | LDA 9       | Cargar en el acumulador A el valor almacenado en la dirección 9 (0x10) |
+| 1         |  0xE0     | OUT         | Mostrar el acumulador en el display  |
+| 2         |  0x1A     | ADD 10      | Sumar al acumulador el contenido de la dirección 10 (0x14)      |
+| 3         |  0xE0     | OUT         | Mostrar el acumulador en el display  |
+| 4         |  0x1B     | ADD 11      | Sumar al acumulador el contenido de la dirección 11 (0x18)      |
+| 5         |  0xE0     | OUT         | Mostrar el acumulador en el display  |
+| 6         |  0x2C     | SUB 12      | Restar al acumulador el contenido de la dirección 12 (0x20)     |
+| 7         |  0xE0     | OUT         | Mostrar el acumulador  |
+| 8         |  0xF0     | HLT         | Detener el procesador |
+| 9         |  0x10     |  Dato       | Número 16 en decimal  |
+| 10        |  0x14     |  Dato       | Número 20 en decimal  |
+| 11        |  0x18     |  Dato       | Número 24 en decimal  |
+| 12        |  0x20     |  Dato       | Número 32 en decimal  |
+| 13        |  0x00     | No usado    | ----   |
+| 14        |  0x00     | No usado    | ----   |
+| 15        |  0x00     | No usado    | ----   |
+
 
 ### Ejemplo 1: 
 
