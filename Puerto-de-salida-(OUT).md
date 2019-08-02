@@ -21,6 +21,9 @@ Por la **salida out** se **emite un tic** cada vez que se **saca un valor** por 
 
 Circuitos de **ejemplo** para **probar** el puerto de salida. Finalizamos la **construcción del SAP-1**
 
+### Programa de pruebas
+
+
 ### Ejemplo 1: 
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
