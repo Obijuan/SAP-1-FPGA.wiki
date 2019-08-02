@@ -5,6 +5,7 @@
 * [Implementación](#implementaci%C3%B3n)
 * [Pruebas](#pruebas)
   * [Programa de pruebas](#programa-de-pruebas)
+  * [Ejemplo 1: Mostrando resultados en el display](#ejemplo-1-mostrando-resultados-en-el-display)
  
 ## Descripción
 
