@@ -46,7 +46,13 @@ Para hacer las **pruebas** utilizaremos el **programa de ejemplo** 10-3 del libr
 | 15        |  0x00     | No usado    | ----   |
 
 
-### Ejemplo 1: 
+### Ejemplo 1: Mostrando resultados en el display
+
+Llega el momento de **completar** nuestro SAP-1. La salida del **registro A** la conectamos al **BUS W** a través del slot 4 y usando la **microorden EA** de la unidad de control para volcar su contenido. La entrada del **registro OUT** se conecta al **BUS W**, y se usa la **microorden LO#** para capturar el dato
+
+![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/OUT/OUT-02.png)
+
+Al **apretar el pulsador** la primera vez, se carga el valor **0x10** en el **registro A**, pero todavía no se muestra nada en el display. Al apretar la segunda vez, se ejecuta la **instrucción OUT** y ya se muestra su valor en hexadecimal: 0010. Los siguientes valores mostrados son: 24, 3C y 1C (Final)
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
