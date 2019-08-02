@@ -15,6 +15,8 @@ Se implementa igual que **cualquiera de los registros** anteriores. De hecho, un
 
 ![](https://github.com/Obijuan/SAP-1-FPGA/raw/master/wiki/OUT/OUT-01.png)
 
+Por la **salida out** se **emite un tic** cada vez que se **saca un valor** por el puerto. Es decir, cada vez que se ejecuta la **instrucción OUT**. Esto nos permite capturar el valor en otro registros, o enviarlo por el **puerto serie** o por un **display SPI**
+
 ## Pruebas
 
 Circuitos de **ejemplo** para **probar** el puerto de salida. Finalizamos la **construcción del SAP-1**
