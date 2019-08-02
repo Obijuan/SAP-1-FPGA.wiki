@@ -55,7 +55,10 @@ Llega el momento de **completar** nuestro SAP-1. La salida del **registro A** la
 
 Al **apretar el pulsador** la primera vez, se carga el valor **0x10** en el **registro A**, pero todavía no se muestra nada en el display. Al apretar la segunda vez, se ejecuta la **instrucción OUT** y ya se muestra su valor en hexadecimal: 0010. Los siguientes valores mostrados son: 24, 3C y 1C (Final)
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/slfHs3QRjHE/0.jpg)](https://www.youtube.com/watch?v=slfHs3QRjHE)
 
+En los **LEDs** se muestra el valor del **PC**, que apunta a la siguiente instrucción a ejecutar. El parpadeo en el display es efecto de la cámara: al verlo en real no se aprecia. Una vez mostrado el resultado final: 1C, al apretar el pulsador se ejecuta HLT y termina. Se enciede el LED externo
+
+Para volver a ejecutarlo hay que apretar **reset** y repetir el proceso. **¡Nuestro SAP-1 está completado!**. Ya ejecuta las **cinco instrucciones**: LDA, ADD, SUB, OUT y HLT. Lo siguiente será encapsularlo en un bloque y programarlo
 
 
