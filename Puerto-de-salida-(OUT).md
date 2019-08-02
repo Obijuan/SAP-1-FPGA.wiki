@@ -7,7 +7,7 @@
  
 ## Descripción
 
-
+El SAP-1 dispone de un **puerto de salida de 8 bits**, denominado **OUT**. Le permite **sacar el dato** que se encuentra en el **registro A** hacia el exterior, para visualizarlo bien en **LEDs** o bien en **displays de 7 segmentos**. Para sacar la información se usa la instrucción OUT
 
 ## Implementación
 
